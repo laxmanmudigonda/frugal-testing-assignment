@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="12" time="26.736" timestamp="2026-12-24T15:13:47.069518+05:30" hostname="Laxman-laptop"><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_fibonacci" time="0.001" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[normal1]" time="4.151"><failure message="assert False&#10; +  where False = any(&lt;generator object test_browser.&lt;locals&gt;.&lt;genexpr&gt; at 0x0000015AF6E14D40&gt;)">base = 'http://127.0.0.1:59043', case = 'normal1'
+
+    @pytest.mark.parametrize("case",["normal1","normal2","normal3","drift","stale","fraction","scientific","numeric","range"])
+    def test_browser(base,case):
+        value={"fraction":1.5,"scientific":"1e7","numeric":"42","range":-1}.get(case)
+        result=asyncio.run(scenario(base,value,case))
+        Path(f"Evidence/{case}.json").write_text(json.dumps(result,indent=2))
+        assert [f["sequence"] for f in result["wire"]][:2]==[1,2]
+        assert all(f["observed_ms"]&gt;=f["requested_ms"]-1 for f in result["wire"])
+        if case=="drift":
+            assert "OPEN" in result["states"] and "HALF_OPEN" in result["states"]
+        if value is None and case!="stale":
+&gt;           assert any(e["event"]=="accepted" for e in result["events"])
+E           assert False
+E            +  where False = any(&lt;generator object test_browser.&lt;locals&gt;.&lt;genexpr&gt; at 0x0000015AF6E14D40&gt;)
+
+Q1_Canvas_Automation\test_canvas.py:53: AssertionError</failure></testcase><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[normal2]" time="2.297"><failure message="assert False&#10; +  where False = any(&lt;generator object test_browser.&lt;locals&gt;.&lt;genexpr&gt; at 0x0000015AF6EB45F0&gt;)">base = 'http://127.0.0.1:59043', case = 'normal2'
+
+    @pytest.mark.parametrize("case",["normal1","normal2","normal3","drift","stale","fraction","scientific","numeric","range"])
+    def test_browser(base,case):
+        value={"fraction":1.5,"scientific":"1e7","numeric":"42","range":-1}.get(case)
+        result=asyncio.run(scenario(base,value,case))
+        Path(f"Evidence/{case}.json").write_text(json.dumps(result,indent=2))
+        assert [f["sequence"] for f in result["wire"]][:2]==[1,2]
+        assert all(f["observed_ms"]&gt;=f["requested_ms"]-1 for f in result["wire"])
+        if case=="drift":
+            assert "OPEN" in result["states"] and "HALF_OPEN" in result["states"]
+        if value is None and case!="stale":
+&gt;           assert any(e["event"]=="accepted" for e in result["events"])
+E           assert False
+E            +  where False = any(&lt;generator object test_browser.&lt;locals&gt;.&lt;genexpr&gt; at 0x0000015AF6EB45F0&gt;)
+
+Q1_Canvas_Automation\test_canvas.py:53: AssertionError</failure></testcase><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[normal3]" time="2.324"><failure message="assert False&#10; +  where False = any(&lt;generator object test_browser.&lt;locals&gt;.&lt;genexpr&gt; at 0x0000015AF6E5A260&gt;)">base = 'http://127.0.0.1:59043', case = 'normal3'
+
+    @pytest.mark.parametrize("case",["normal1","normal2","normal3","drift","stale","fraction","scientific","numeric","range"])
+    def test_browser(base,case):
+        value={"fraction":1.5,"scientific":"1e7","numeric":"42","range":-1}.get(case)
+        result=asyncio.run(scenario(base,value,case))
+        Path(f"Evidence/{case}.json").write_text(json.dumps(result,indent=2))
+        assert [f["sequence"] for f in result["wire"]][:2]==[1,2]
+        assert all(f["observed_ms"]&gt;=f["requested_ms"]-1 for f in result["wire"])
+        if case=="drift":
+            assert "OPEN" in result["states"] and "HALF_OPEN" in result["states"]
+        if value is None and case!="stale":
+&gt;           assert any(e["event"]=="accepted" for e in result["events"])
+E           assert False
+E            +  where False = any(&lt;generator object test_browser.&lt;locals&gt;.&lt;genexpr&gt; at 0x0000015AF6E5A260&gt;)
+
+Q1_Canvas_Automation\test_canvas.py:53: AssertionError</failure></testcase><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[drift]" time="2.310"><failure message="AssertionError: assert ('OPEN' in ['CLOSED', 'CLOSED'])">base = 'http://127.0.0.1:59043', case = 'drift'
+
+    @pytest.mark.parametrize("case",["normal1","normal2","normal3","drift","stale","fraction","scientific","numeric","range"])
+    def test_browser(base,case):
+        value={"fraction":1.5,"scientific":"1e7","numeric":"42","range":-1}.get(case)
+        result=asyncio.run(scenario(base,value,case))
+        Path(f"Evidence/{case}.json").write_text(json.dumps(result,indent=2))
+        assert [f["sequence"] for f in result["wire"]][:2]==[1,2]
+        assert all(f["observed_ms"]&gt;=f["requested_ms"]-1 for f in result["wire"])
+        if case=="drift":
+&gt;           assert "OPEN" in result["states"] and "HALF_OPEN" in result["states"]
+E           AssertionError: assert ('OPEN' in ['CLOSED', 'CLOSED'])
+
+Q1_Canvas_Automation\test_canvas.py:51: AssertionError</failure></testcase><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[stale]" time="2.631" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[fraction]" time="2.668" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[scientific]" time="2.781" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[numeric]" time="2.815" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[range]" time="2.643" /><testcase classname="Q2_API_Replay_Testing.test_transactions" name="test_signed_lifecycle" time="0.031" /><testcase classname="Q3_Shadow_DOM.test_shadow" name="test_closed_boundary" time="0.872" /></testsuite></testsuites>

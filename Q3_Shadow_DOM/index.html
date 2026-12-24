@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Ledger authorization</title>
+<style>body{font:18px system-ui;max-width:600px;margin:12vh auto;background:#112437;color:#eef5fa}enterprise-portal{display:block;background:#203b50;padding:32px;border-radius:12px}</style>
+<h1>Simulated ledger</h1><enterprise-portal></enterprise-portal><p role="status" aria-live="polite">Awaiting authorization</p>
+<script>
+function mount(host,mode,tag){
+ const root=host.attachShadow({mode}),child=document.createElement(tag);
+ child.className='node-'+crypto.randomUUID();root.append(child);
+ if(mode==='closed' && location.search==='?fixture') window.fixtureRoot=()=>root;
+ return child;
+}
+customElements.define('security-sandbox',class extends HTMLElement{
+ connectedCallback(){const b=mount(this,'open','button');b.textContent='Authorize simulated ledger';
+ b.onclick=()=>{b.disabled=true;document.querySelector('[role=status]').textContent='Authorization recorded'}}
+});
+customElements.define('payment-terminal',class extends HTMLElement{
+ connectedCallback(){mount(this,location.search==='?open'?'open':'closed','security-sandbox')}
+});
+customElements.define('enterprise-portal',class extends HTMLElement{
+ connectedCallback(){mount(this,'open','payment-terminal')}
+});
+</script></html>

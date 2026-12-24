@@ -1,0 +1,36 @@
+{
+  "rejection": "Stale sequence",
+  "recovered": 3,
+  "wire": [
+    {
+      "sequence": 1,
+      "received": 24287.359,
+      "scheduled": 24288.359,
+      "delivered": 24288.375,
+      "original_balance": 25001,
+      "forwarded_balance": 25001,
+      "requested_ms": 1000,
+      "observed_ms": 1015.9999999996217
+    },
+    {
+      "sequence": 2,
+      "received": 24287.812,
+      "scheduled": 24288.812,
+      "delivered": 24288.828,
+      "original_balance": 25002,
+      "forwarded_balance": 25002,
+      "requested_ms": 1000,
+      "observed_ms": 1015.9999999996217
+    },
+    {
+      "sequence": 3,
+      "received": 24289.312,
+      "scheduled": 24291.312,
+      "delivered": 24291.328,
+      "original_balance": 25003,
+      "forwarded_balance": 25003,
+      "requested_ms": 2000,
+      "observed_ms": 2015.9999999996217
+    }
+  ]
+}

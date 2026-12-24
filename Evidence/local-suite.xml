@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="14" time="38.800" timestamp="2026-12-24T15:33:45.925716+05:30" hostname="Laxman-laptop"><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_fibonacci" time="0.001" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[normal1]" time="3.972" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[normal2]" time="2.511" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[normal3]" time="2.479" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[drift]" time="2.480"><failure message="AssertionError: assert ('OPEN' in ['CLOSED', 'CLOSED'])">base = 'http://127.0.0.1:56901', case = 'drift'
+
+    @pytest.mark.parametrize("case",["normal1","normal2","normal3","drift","stale","fraction","scientific","numeric","range"])
+    def test_browser(base,case):
+        value={"fraction":1.5,"scientific":"1e7","numeric":"42","range":-1}.get(case)
+        result=asyncio.run(scenario(base,value,case))
+        Path(f"Evidence/{case}.json").write_text(json.dumps(result,indent=2))
+        assert [f["sequence"] for f in result["wire"]][:2]==[1,2]
+        assert all(f["observed_ms"]&gt;=f["requested_ms"]-1 for f in result["wire"])
+        if value is not None:
+            frame=result["wire"][1]
+            assert frame["original_balance"]==25002 and frame["forwarded_balance"]==value
+            assert result["recovered"]&gt;=3
+        if case=="drift":
+&gt;           assert "OPEN" in result["states"] and "HALF_OPEN" in result["states"]
+E           AssertionError: assert ('OPEN' in ['CLOSED', 'CLOSED'])
+
+Q1_Canvas_Automation\test_canvas.py:55: AssertionError</failure></testcase><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[stale]" time="4.704" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[fraction]" time="4.714" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[scientific]" time="4.750" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[numeric]" time="4.696" /><testcase classname="Q1_Canvas_Automation.test_canvas" name="test_browser[range]" time="4.703" /><testcase classname="Q2_API_Replay_Testing.test_transactions" name="test_alert_negative_control" time="0.003" /><testcase classname="Q2_API_Replay_Testing.test_transactions" name="test_signed_lifecycle" time="0.191" /><testcase classname="Q3_Shadow_DOM.test_shadow" name="test_closed_boundary" time="1.272" /><testcase classname="Q3_Shadow_DOM.test_shadow" name="test_open_keyboard" time="1.072" /></testsuite></testsuites>

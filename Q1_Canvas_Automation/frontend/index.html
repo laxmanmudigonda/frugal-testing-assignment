@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Frugal MarketStream</title>
+<link rel="stylesheet" href="/assets/dashboard.css">
+<main><header><div><h1>Frugal MarketStream</h1><p>Synthetic market simulator</p></div><output id="connection">Connecting</output></header>
+<div class="workspace"><section class="panel market"><div class="bar"><h2>Market grid</h2><button id="pause" aria-pressed="false">Pause display</button></div>
+<canvas width="740" height="280" aria-label="Streaming market grid"></canvas><div id="quote">
+<div>Instrument<strong id="symbolValue">-</strong></div><div>Last price<strong id="priceValue">-</strong></div><div>Frame<strong id="frameValue">-</strong></div><div>Balance<strong id="balanceValue">-</strong></div></div></section>
+<section class="panel settings"><h2>Simulation controls</h2><form method="get"><label>Loading (ms) <input name="loading_ms" type="number" min="100" max="5000" value="450" required></label>
+<label>Active (ms) <input name="active_ms" type="number" min="100" max="5000" value="1500" required></label>
+<label>Position <select name="layout"><option>moving</option><option>fixed</option></select></label><button>Apply controls</button></form></section></div><p role="alert" id="error"></p>
+<section class="panel monitor"><h2>Session events</h2><pre id="events" aria-label="Event monitor">Waiting for connection...</pre></section></main><script src="/assets/market.js"></script></html>
