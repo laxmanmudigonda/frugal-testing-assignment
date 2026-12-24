@@ -1,0 +1,100 @@
+{
+  "target": {
+    "x": 411.9462536989544,
+    "y": 330.1373046875,
+    "frames": 1,
+    "validated": 1569.6000000014901
+  },
+  "events": [
+    {
+      "event": "click",
+      "time": 1607.800000000745,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "accepted",
+      "time": 1607.800000000745,
+      "sequence": 2
+    },
+    {
+      "event": "up",
+      "time": 1607.6000000014901,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "down",
+      "time": 1607.2000000029802,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "hover",
+      "time": 1606.6000000014901,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "click",
+      "time": 1600.800000000745,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "up",
+      "time": 1600.5,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "drag",
+      "time": 1595.5,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "down",
+      "time": 1582.300000000745,
+      "x": 412,
+      "y": 330
+    },
+    {
+      "event": "hover",
+      "time": 1579.4000000022352,
+      "x": 412,
+      "y": 330
+    },
+    {
+      "event": "connected",
+      "time": 77.20000000298023
+    }
+  ],
+  "latency_ms": 38.19999999925494,
+  "wire": [
+    {
+      "sequence": 1,
+      "received": 27799.328,
+      "scheduled": 27800.328,
+      "delivered": 27800.343,
+      "original_balance": 25001,
+      "forwarded_balance": 25001,
+      "requested_ms": 1000,
+      "observed_ms": 1014.9999999994179
+    },
+    {
+      "sequence": 2,
+      "received": 27799.781,
+      "scheduled": 27800.781,
+      "delivered": 27800.796,
+      "original_balance": 25002,
+      "forwarded_balance": 25002,
+      "requested_ms": 1000,
+      "observed_ms": 1014.9999999994179
+    }
+  ],
+  "states": [
+    "CLOSED",
+    "CLOSED"
+  ]
+}

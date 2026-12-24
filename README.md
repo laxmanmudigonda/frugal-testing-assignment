@@ -1,54 +1,63 @@
-﻿# Frugal Testing · Software Engineering Lab
+﻿# Frugal Testing | Software Engineering Lab
 
-Three local applications explore how to test software whose state changes between actions. Follow a synthetic quote from a FastAPI WebSocket to a Canvas tile, trace a transaction from creation to settlement, or use a keyboard to authorize an action inside nested Web Components.
+Three local projects for the AI-Native Software Engineer internship assignment. Each uses synthetic data and can be demonstrated independently.
 
-[Run the dashboard](#run-the-dashboard) · [Explore the applications](#explore-the-applications) · [Verify the build](#verify-the-build)
+| Project | Open locally | Recorded verification | Walkthrough |
+| --- | --- | --- | --- |
+| **[Q1 · MarketStream Canvas dashboard](Q1_Canvas_Automation/README.md)** | [Dashboard · port 8000](http://127.0.0.1:8000/) | 13 tests covering delayed WebSocket frames, pixel detection, pointer gestures and recovery | [Q1 video](Q1_workflow%20video.mp4) |
+| **[Q2 · Transaction API](Q2_API_Replay_Testing/README.md)** | [Swagger UI · port 8001](http://127.0.0.1:8001/docs) | 4 tests covering signed settlement, duplicate requests and transaction history | [Q2 video](Q2_workflow%20video.mp4) |
+| **[Q3 · Accessible Web Components](Q3_Shadow_DOM/README.md)** | [Keyboard demo · port 8002](http://127.0.0.1:8002/?open) | 2 tests covering closed-root visibility, keyboard focus and status updates | [Q3 video](Q3_workflow%20video.mp4) |
 
-![MarketStream dashboard with a live Canvas quote, simulation controls and session events](Evidence/normal1.png)
+**Latest recorded full run:** 19 passed in 57.58 seconds on Windows with Python 3.12 and Chromium. Starlette emitted one TestClient deprecation warning. [Terminal log](Evidence/regression-verification.log) · [JUnit results](Evidence/regression-verification.xml)
 
-## Run the dashboard
+## Run a project
 
-From the project root in Windows PowerShell, start the existing Python environment directly.
+From the repository root in PowerShell, start the server for the project you want, then open its local link in the table above. Press **Ctrl+C** to stop a server. For a fresh checkout, complete the setup below first.
+
+### Q1 · MarketStream Canvas dashboard
 
 ```powershell
 .\.venv\Scripts\python.exe -m uvicorn Q1_Canvas_Automation.app:app --host 127.0.0.1 --port 8000
 ```
 
-Open [Frugal MarketStream on localhost](http://127.0.0.1:8000). Choose **fixed** under Position, set **Loading (ms)** to **2000**, and select **Apply controls**. Watch the tile switch from loading to active at the same position. **Pause display** freezes the quote and frame counter. Resume to see the newest valid update. Stop the server with **Ctrl+C**.
+Choose **fixed** under Position and increase **Loading (ms)** to see the gray tile turn green. The automation locates the active tile from its pixels and drags it 15 CSS pixels. In the recorded gesture, two browser clicks produced one accepted operation. [Gesture evidence](Evidence/canvas_interaction_integrity.json) · [Pixel-to-click timings](Evidence/canvas_interaction_timing.json) · [Seven delayed frames](Evidence/fibonacci_full_sequence.json)
 
-## Explore the applications
+![MarketStream displaying a synthetic quote and simulation controls](Evidence/normal1.png)
 
-| Application | What to try | What the tests check |
-| --- | --- | --- |
-| [MarketStream](Q1_Canvas_Automation/README.md) | Change tile timing and position. Watch frame numbers as the three fictional instruments rotate. | Playwright samples Canvas pixels, converts the tile center to viewport coordinates, and interacts with the active quote. |
-| [Transaction API](Q2_API_Replay_Testing/README.md) | Create a pending transaction and inspect its history. Repeat a creation key to see the duplicate response. | Pytest checks settlement, amount validation, duplicate handling and the consistency of the recorded events. |
-| [Web Components](Q3_Shadow_DOM/README.md) | Open the demo in open-root mode, press Tab to focus the authorization button, then press Enter. | Browser checks cover accessible names, keyboard activation, disabled state and the live status message. |
-
-Each guide includes its own launch command. All three applications run locally and use synthetic data. Restarting the transaction service clears its in-memory ledger.
-
-## Verify the build
+### Q2 · Transaction API
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest -v --durations=16 --junitxml=Evidence/run.xml
+.\.venv\Scripts\python.exe -m uvicorn Q2_API_Replay_Testing.app:app --host 127.0.0.1 --port 8001
 ```
 
-The suite starts its own local test servers and launches headless Chromium. To inspect a single feature, append its test directory to the command, for example `Q1_Canvas_Automation`.
+In Swagger UI, execute **GET /health**, then **POST /transactions**. The live HTTP test also performs a signed settlement and repeats it. The server returned 201 for creation, 200 for settlement and 409 for the duplicate. Comparing the two histories confirmed exactly one settlement. [Live HTTP evidence](Evidence/q2_live_http_lifecycle.json) · [Recording demo script](Video_Presentation/run_q2_demo.py)
 
-| Evidence | How to read it |
-| --- | --- |
-| [Regression run](Evidence/dashboard-review.log) · [JUnit XML](Evidence/dashboard-review.xml) | Individual outcomes, warnings and elapsed time for the dashboard revision. |
-| [Normal interaction](Evidence/normal1.json) | Compare the final pixel observation with the click timestamp. Latency includes the intentional gesture delay. |
-| [Stale frame recovery](Evidence/stale.json) | Find the rejection and the later sequence that restored valid updates. |
-| [Implementation and interview guide](Documentation/Local_Requirements.md) | Trace requirements to their tests and read how the drifting-tile failure was diagnosed. |
+### Q3 · Accessible Web Components
 
-## Set up another Windows machine
+```powershell
+.\.venv\Scripts\python.exe -m http.server 8002 --bind 127.0.0.1 --directory Q3_Shadow_DOM
+```
 
-The verified workspace uses Python 3.12 and Playwright Chromium. For an offline setup, supply the pinned packages as local wheels and copy the matching Playwright browser cache to the new machine. Replace the example wheel path with your own.
+On the keyboard demo page, press **Tab** to focus the authorization button and **Enter** to activate it. The button disables and the status changes to **Authorization recorded**. A separate test inspects the closed-root example through Chromium's accessibility tree. [Keyboard screenshot](Evidence/keyboard.png) · [Accessibility analysis prompt](Q3_Shadow_DOM/accessibility_system_prompt.md)
+
+## Setup and test
+
+Install Git LFS before cloning to retrieve the walkthrough videos. In an existing clone, run `git lfs pull`. For an offline Python setup, supply a local wheel directory and the matching cached Playwright Chromium binaries. Replace the example wheel path with your local directory.
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --no-index --find-links C:\wheels -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install --no-index --find-links C:\wheels -r requirements-practical.txt
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-If Chromium cannot launch, check that its build matches the Playwright version in [requirements.txt](requirements.txt). Browser timings vary with the machine and display scheduling.
+The tests launch their own servers and browser sessions. To preserve committed screenshots and measurements, follow the [clean-copy test instructions](Submission_Ready/README.md). To run a single project, pass its directory to pytest, for example:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest Q3_Shadow_DOM -v
+```
+
+## Submission and evidence
+
+- [Submission PDF](Submission/Laxman_Mudigonda_GITAM_University_Hyderabad_2023005703.pdf) · [Editable submission](Submission/Frugal_Testing_Revised_Editable.md)
+- [Technical audit](Documentation/Final_Technical_Audit.md) · [Requirement traceability matrix](Documentation/Requirement_Traceability_Matrix.md)
+- [Practical walkthrough guide](Video_Presentation/Practical_Walkthrough.md) · [Packaged projects](Submission_Ready/README.md)

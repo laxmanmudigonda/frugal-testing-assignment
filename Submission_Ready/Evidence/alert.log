@@ -1,0 +1,1 @@
+CRITICAL root:test_transactions.py:13 REPLAY_VULNERABILITY: duplicate update accepted

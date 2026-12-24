@@ -1,0 +1,48 @@
+Extract from the full regression log
+Q2_API_Replay_Testing/test_live_http.py::test_live_http_lifecycle PASSED [ 73%]
+Measured case data
+{
+  "transaction_id": "5282a419fbe14d863ed1c0ec23e3b24c",
+  "transport": "loopback HTTP",
+  "create_status": 201,
+  "first_status": 200,
+  "duplicate_status": 409,
+  "duplicate_detail": {
+    "detail": "Challenge already consumed"
+  },
+  "before": [
+    {
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "state": "pending",
+      "amount": 0,
+      "digest": "d73e2e40bef9947f8661283f543aee4eb6f123c4970eec2d4a3b1d8c2c7a7969"
+    },
+    {
+      "previous": "d73e2e40bef9947f8661283f543aee4eb6f123c4970eec2d4a3b1d8c2c7a7969",
+      "state": "settled",
+      "amount": 42,
+      "digest": "0075de6edef1c96a64e344fdf49ef8f4fd2aad76e34abc1323b71fcfdc1243a0"
+    }
+  ],
+  "after": [
+    {
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "state": "pending",
+      "amount": 0,
+      "digest": "d73e2e40bef9947f8661283f543aee4eb6f123c4970eec2d4a3b1d8c2c7a7969"
+    },
+    {
+      "previous": "d73e2e40bef9947f8661283f543aee4eb6f123c4970eec2d4a3b1d8c2c7a7969",
+      "state": "settled",
+      "amount": 42,
+      "digest": "0075de6edef1c96a64e344fdf49ef8f4fd2aad76e34abc1323b71fcfdc1243a0"
+    }
+  ],
+  "settlements": 1,
+  "target_ms": 150,
+  "dispatch_interval_ms": 150.4382,
+  "deviation_ms": 0.4381999999999948,
+  "exactly_150_ms": false,
+  "first_rtt_ms": 2.0929,
+  "duplicate_rtt_ms": 2.7139
+}

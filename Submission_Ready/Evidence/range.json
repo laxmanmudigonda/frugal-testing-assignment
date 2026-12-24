@@ -1,0 +1,36 @@
+{
+  "rejection": "Invalid market update",
+  "recovered": 3,
+  "wire": [
+    {
+      "sequence": 1,
+      "received": 27823.171,
+      "scheduled": 27824.171,
+      "delivered": 27824.171,
+      "original_balance": 25001,
+      "forwarded_balance": 25001,
+      "requested_ms": 1000,
+      "observed_ms": 1000.0
+    },
+    {
+      "sequence": 2,
+      "received": 27823.625,
+      "scheduled": 27824.625,
+      "delivered": 27824.64,
+      "original_balance": 25002,
+      "forwarded_balance": -1,
+      "requested_ms": 1000,
+      "observed_ms": 1014.9999999994179
+    },
+    {
+      "sequence": 3,
+      "received": 27825.14,
+      "scheduled": 27827.14,
+      "delivered": 27827.156,
+      "original_balance": 25003,
+      "forwarded_balance": 25003,
+      "requested_ms": 2000,
+      "observed_ms": 2015.9999999996217
+    }
+  ]
+}

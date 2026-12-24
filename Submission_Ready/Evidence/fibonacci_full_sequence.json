@@ -1,0 +1,292 @@
+{
+  "scenario": "f2b9eb3d1e8447c789c2c79d2f5c49e1",
+  "frames": [
+    {
+      "sequence": 1,
+      "expected_delay_ms": 1000,
+      "actual_delay_ms": 1013.7388000002829,
+      "browser": {
+        "payload": {
+          "symbol": "ASTER",
+          "sequence": 1,
+          "timestamp": 1798125200786,
+          "state": "loading",
+          "x": 371,
+          "y": 88,
+          "balance": 25001,
+          "price": 100.76
+        },
+        "rendered": 1,
+        "displayed": 1,
+        "at_ms": 1100.7999999970198
+      },
+      "intercepted": {
+        "sequence": 1,
+        "received": 37425.9562463,
+        "scheduled": 37426.9562463,
+        "delivered": 37426.9699851,
+        "payload": {
+          "symbol": "ASTER",
+          "sequence": 1,
+          "timestamp": 1798125200786,
+          "state": "loading",
+          "x": 371,
+          "y": 88,
+          "balance": 25001,
+          "price": 100.76
+        },
+        "original_balance": 25001,
+        "forwarded_balance": 25001,
+        "requested_ms": 1000,
+        "observed_ms": 1013.7388000002829
+      },
+      "passed": true
+    },
+    {
+      "sequence": 2,
+      "expected_delay_ms": 1000,
+      "actual_delay_ms": 1010.8326999979909,
+      "browser": {
+        "payload": {
+          "symbol": "ASTER",
+          "sequence": 2,
+          "timestamp": 1798125201243,
+          "state": "active",
+          "x": 371,
+          "y": 88,
+          "balance": 25002,
+          "price": 98.34
+        },
+        "rendered": 2,
+        "displayed": 2,
+        "at_ms": 1542.3999999985099
+      },
+      "intercepted": {
+        "sequence": 2,
+        "received": 37426.411383,
+        "scheduled": 37427.411383,
+        "delivered": 37427.4222157,
+        "payload": {
+          "symbol": "ASTER",
+          "sequence": 2,
+          "timestamp": 1798125201243,
+          "state": "active",
+          "x": 371,
+          "y": 88,
+          "balance": 25002,
+          "price": 98.34
+        },
+        "original_balance": 25002,
+        "forwarded_balance": 25002,
+        "requested_ms": 1000,
+        "observed_ms": 1010.8326999979909
+      },
+      "passed": true
+    },
+    {
+      "sequence": 3,
+      "expected_delay_ms": 2000,
+      "actual_delay_ms": 2017.3214999958873,
+      "browser": {
+        "payload": {
+          "symbol": "CIRRUS",
+          "sequence": 3,
+          "timestamp": 1798125202735,
+          "state": "loading",
+          "x": 588,
+          "y": 74,
+          "balance": 25003,
+          "price": 100.56
+        },
+        "rendered": 3,
+        "displayed": 3,
+        "at_ms": 4040
+      },
+      "intercepted": {
+        "sequence": 3,
+        "received": 37427.9030475,
+        "scheduled": 37429.9030475,
+        "delivered": 37429.920369,
+        "payload": {
+          "symbol": "CIRRUS",
+          "sequence": 3,
+          "timestamp": 1798125202735,
+          "state": "loading",
+          "x": 588,
+          "y": 74,
+          "balance": 25003,
+          "price": 100.56
+        },
+        "original_balance": 25003,
+        "forwarded_balance": 25003,
+        "requested_ms": 2000,
+        "observed_ms": 2017.3214999958873
+      },
+      "passed": true
+    },
+    {
+      "sequence": 4,
+      "expected_delay_ms": 3000,
+      "actual_delay_ms": 3010.3287999954773,
+      "browser": {
+        "payload": {
+          "symbol": "CIRRUS",
+          "sequence": 4,
+          "timestamp": 1798125203170,
+          "state": "active",
+          "x": 588,
+          "y": 74,
+          "balance": 25004,
+          "price": 98.41
+        },
+        "rendered": 4,
+        "displayed": 4,
+        "at_ms": 5467.89999999851
+      },
+      "intercepted": {
+        "sequence": 4,
+        "received": 37428.3382961,
+        "scheduled": 37431.3382961,
+        "delivered": 37431.3486249,
+        "payload": {
+          "symbol": "CIRRUS",
+          "sequence": 4,
+          "timestamp": 1798125203170,
+          "state": "active",
+          "x": 588,
+          "y": 74,
+          "balance": 25004,
+          "price": 98.41
+        },
+        "original_balance": 25004,
+        "forwarded_balance": 25004,
+        "requested_ms": 3000,
+        "observed_ms": 3010.3287999954773
+      },
+      "passed": true
+    },
+    {
+      "sequence": 5,
+      "expected_delay_ms": 5000,
+      "actual_delay_ms": 5014.167900000757,
+      "browser": {
+        "payload": {
+          "symbol": "FERN",
+          "sequence": 5,
+          "timestamp": 1798125204675,
+          "state": "loading",
+          "x": 559,
+          "y": 104,
+          "balance": 25005,
+          "price": 98.26
+        },
+        "rendered": 5,
+        "displayed": 5,
+        "at_ms": 8977.39999999851
+      },
+      "intercepted": {
+        "sequence": 5,
+        "received": 37429.8436197,
+        "scheduled": 37434.8436197,
+        "delivered": 37434.8577876,
+        "payload": {
+          "symbol": "FERN",
+          "sequence": 5,
+          "timestamp": 1798125204675,
+          "state": "loading",
+          "x": 559,
+          "y": 104,
+          "balance": 25005,
+          "price": 98.26
+        },
+        "original_balance": 25005,
+        "forwarded_balance": 25005,
+        "requested_ms": 5000,
+        "observed_ms": 5014.167900000757
+      },
+      "passed": true
+    },
+    {
+      "sequence": 6,
+      "expected_delay_ms": 8000,
+      "actual_delay_ms": 8004.232300001604,
+      "browser": {
+        "payload": {
+          "symbol": "FERN",
+          "sequence": 6,
+          "timestamp": 1798125205110,
+          "state": "active",
+          "x": 559,
+          "y": 104,
+          "balance": 25006,
+          "price": 101.04
+        },
+        "rendered": 6,
+        "displayed": 6,
+        "at_ms": 12401.89999999851
+      },
+      "intercepted": {
+        "sequence": 6,
+        "received": 37430.2785123,
+        "scheduled": 37438.2785123,
+        "delivered": 37438.2827446,
+        "payload": {
+          "symbol": "FERN",
+          "sequence": 6,
+          "timestamp": 1798125205110,
+          "state": "active",
+          "x": 559,
+          "y": 104,
+          "balance": 25006,
+          "price": 101.04
+        },
+        "original_balance": 25006,
+        "forwarded_balance": 25006,
+        "requested_ms": 8000,
+        "observed_ms": 8004.232300001604
+      },
+      "passed": true
+    },
+    {
+      "sequence": 7,
+      "expected_delay_ms": 8000,
+      "actual_delay_ms": 8005.748899995524,
+      "browser": {
+        "payload": {
+          "symbol": "ASTER",
+          "sequence": 7,
+          "timestamp": 1798125206618,
+          "state": "loading",
+          "x": 111,
+          "y": 111,
+          "balance": 25007,
+          "price": 98.63
+        },
+        "rendered": 7,
+        "displayed": 7,
+        "at_ms": 13911.60000000149
+      },
+      "intercepted": {
+        "sequence": 7,
+        "received": 37431.7865831,
+        "scheduled": 37439.7865831,
+        "delivered": 37439.792332,
+        "payload": {
+          "symbol": "ASTER",
+          "sequence": 7,
+          "timestamp": 1798125206618,
+          "state": "loading",
+          "x": 111,
+          "y": 111,
+          "balance": 25007,
+          "price": 98.63
+        },
+        "original_balance": 25007,
+        "forwarded_balance": 25007,
+        "requested_ms": 8000,
+        "observed_ms": 8005.748899995524
+      },
+      "passed": true
+    }
+  ]
+}

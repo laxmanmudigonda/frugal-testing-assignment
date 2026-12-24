@@ -1,0 +1,632 @@
+Frugal Testing AI-Native Software Engineer Intern 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+AI-Native Software Engineer Intern 
+ 
+ 
+ 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+Subject: Frugal Testing AI-Native Software 
+Engineer Intern Rounds 
+Welcome to the BuildNexTech & Frugal Testing AI-Native Software Engineer Intern rounds. In this 
+exam, you will find two sections: 
+● Section A: A series of 3 questions, all of which are compulsory. UI Automation (15 points) + 
+API Automation (4 points) + Locators & Prompt Engineering (1 point). 
+● Section B: Evaluated across Questions 4 through 20 (14 Scenario/Analytical Questions + 
+Q21 Markdown Article). Each scenario question is worth 5 points (14 * 5 = 70 points total). 
+● Final Deliverables & Presentation Compliance: Q21 & Q23 are 5 points each 
+General Instructions 
+Also, follow the instructions precisely on how to save and share your test code and response 
+document. 
+1. Skill Level Assumption: It has been assumed that modern, AI-assisted development and 
+automation testing is a totally new practice for the person attempting this exercise. 
+2. Response Depth: It is highly recommended that all descriptive answers in Section B be 
+precise, professional, and should not be more than 150 words. 
+3. Permissible Resources: Please do not take manual help from other individuals, but feel 
+free to leverage the internet while doing this assignment. The use of AI coding assistants 
+and AI agents is permitted as this is an AI-Native Software Engineer Role.  
+4. Originality: There should not be any uncredited plagiarism. Your personal voice and 
+engineering logic must be apparent. 
+5. Timeline: The closure time for this homework is 32 Hours.  
+For any queries or help, kindly get in contact with your placement coordinator. 
+Prerequisites for Section A 
+You may choose to implement Section A using Java (Selenium/Playwright + RestAssured) or 
+Python/Node.js (Selenium/Playwright + Requests/Axios). The traditional Java setup requirements 
+are: 
+● Download and install the Java Development Kit (JDK) 
+● Install Eclipse / IntelliJ IDE (or VS Code / Cursor for Python/Node.js) 
+● Download the Selenium Java Client Driver (or relevant package manager binaries) 
+● Configure the IDE with the correct WebDriver / Library dependencies 
+● Download the Rest Assured JAR files (or equivalent REST API validation libraries) 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+Submission Guidelines 
+The final submission must be delivered directly to your placement cell officer. Late or structurally 
+non-compliant submissions will be automatically filtered out by our evaluation engine.  
+● Answering the questions in the Pre-Evaluation Disclosures & Alignment section is 
+mandatory. Your assignment won’t be evaluated otherwise.   
+● Required Submission Format: You are required to submit a single, unified PDF document. 
+All text responses, project links, and video URLs must be consolidated into this file.  
+○ File Naming Convention: 
+<Name_of_Candidate>_<CollegeName>_<Roll_Number>.pdf 
+● Document Structure & Requirements:  
+Section A: Practical Anti-AI Engineering & Automation 
+Inside your single PDF document, under the Section A heading, you must explicitly 
+separate your responses by question. For each question, paste a unique, unrestricted 
+Google Drive Folder Link. Ensure all link permissions are set to "Anyone with the link can 
+view" before submitting. 
+Your document layout for Section A must look exactly like this: 
+Q1. Dynamic HTML5 Canvas State Drifts & Asynchronous Race Interceptions 
+Google Drive Folder Link: [Insert your specific Q1 Drive link here] 
+Folder Contents: Must contain your complete raw source code scripts for Q1 and a single, 
+sequentially combined workflow video.  
+Q2. Cryptographic Replay Testing, Stateful Nonces & Hash-Chain API Chaining 
+Google Drive Folder Link: [Insert your specific Q2 Drive link here] 
+Folder Contents: Must contain your complete raw source code scripts for Q2 and a single, 
+sequentially combined workflow video.  
+Q3. Sealed Closed-Boundary Shadow DOM Pathfinding & Accessibility Tree  
+Refactoring 
+Google Drive Folder Link: [Insert your specific Q3 Drive link here] 
+Folder Contents: Must contain your complete engineering artifacts/scripts for Q3 and a 
+single, sequentially combined workflow video.  
+⚠ Mandatory Video Workflow Specifications (Required for each folder): 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+To make the submission process efficient, you are not required to record hours of live 
+coding. Instead, you may read the assignment, solve it using generative AI tools, generate 
+the outputs, and complete all tasks before opening your screen recorder.      
+Once your solution is fully functional, open your screen recording software and record a 
+walkthrough explicitly showing the following three checkpoints: 
+ 
+● The Output Window: Show the final, running execution of your automation 
+suite, tool outputs, or terminal logs proving that all criteria have been 
+successfully met.  
+● The Source Code: Open your IDE and walk through your implementation. You 
+must scroll through and display your entire source code directory and scripts 
+so the evaluation team can review your structural logic.  
+● GenAI Usage & Prompt History: Bring your generative AI chat window (e.g., 
+ChatGPT, Claude, Cursor history) directly onto the screen. We want to see 
+your historical thought process: the exact prompts you engineered to solve the 
+task, how you structured your iterative queries, and how you leveraged AI to 
+debug errors or refine code on the fly.  
+Note: Submissions missing any of these three visual validation checkpoints within 
+their video files will be flagged as non-compliant and automatically filtered out by our 
+screening engine.  
+Section B: Core Competencies, AI Reasoning & Scenarios 
+● Direct In-Doc Responses: You must type out your detailed, technical answers for 
+all scenarios (Q4 through Triage/Article challenges), your psychometric profile 
+selections, and your complete engineering article directly within the same primary 
+PDF document. 
+● Formatting Metric: All descriptive answers must maintain a professional, 
+data-justified voice with a mandatory depth of not more than 150 words per question. 
+Video CV Presentation Link 
+Google Drive Hosting: Upload your 2-to-3 minute video presentation to Google Drive and 
+insert the live shareable URL link under the designated Q23 placeholder at the very end 
+of your primary PDF document. Ensure permissions are fully cleared for external reviewers. 
+ 
+Section 0: Pre-Evaluation Disclosures & Alignment  
+1. Please confirm your consent to sign a bond for 30 months (including a 12-month internship).  
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+2. Submit your assignment if you are comfortable with this bond. 
+3. Have you received the stipend and CTC details? Please confirm by providing the details here. 
+4. Are you willing to relocate to Gachibowli, Hyderabad? 
+5. What motivated you to pursue a career in AI Native Software Engineering Role? 
+6. Why do you want to join a software testing firm like Frugal Testing? 
+ 
+Section A: Practical Anti-AI Engineering & Automation 
+Total Score: 20 points.  
+Implement using Java (Playwright/Selenium + RestAssured) or Python/Node.js. 
+ 
+Q1. Dynamic HTML5 Canvas State Drifts & Asynchronous Race 
+Interceptions (15 points) 
+● Target Website: Any data-streaming, live stock terminal, localized interactive layout grid, or 
+multiplayer HTML5 gaming sandbox mapping dynamic elements directly via WebGL/HTML5 
+Canvas components (e.g., public mock canvas streaming pages, localized canvas stock 
+ticker sandboxes, or interactive data charts). 
+Note for candidates: While live production platforms like TradingView feature HTML5 
+canvas charts, their anti-bot protections and proprietary protocol wrappers prevent 
+deep WebSocket modification. For this evaluation, you may implement this 
+automation against any open-source or custom localized canvas streaming testbed 
+that utilizes standard WebSockets (ws:// or wss://) to broadcast visible updates. 
+● The AI-Proof Core: LLMs rely entirely on static DOM locators. This test completely strips 
+standard HTML elements out of the equation, forcing the student to manipulate and 
+automate targeting against raw pixel coordinate variations changing under high-frequency 
+WebSocket thread latency. 
+● Execution Specifications: 
+1. WebSocket Stream Corruption & Jitter: Programmatically hook into the active 
+browser connection using your framework's network proxy mechanism (e.g., 
+Playwright's page.route or CDP Sessions). Intercept incoming binary data packets or 
+WebSocket messages and inject a dynamically scaling network delay model (1000 
+ms x Fibonacci sequence step) capped at 8000 ms. 
+2. The Anti-AI Constraint: Absolutely no static delays, visibility fluent polls, or simple 
+bounding-box checks are permitted. You must construct a custom coordinate 
+calculation engine that polls pixel-color variations on the Canvas rendering context 
+via embedded JavaScript execution loops (requestAnimationFrame), identifying 
+when an state changes from an implicit gray loading threshold to an active element 
+color layout. 
+3. The Race Injection Trap: Fire an ultra-rapid series of "Chained Actions" (Hover -> 
+Drag 15px X-axis -> Click) within 30 ms - 100 ms of the pixel state validation change. 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+Your code must programmatically isolate and handle coordinate deviations, stale 
+frames, or browser repaint lags by wrapping the interaction layer inside a custom 
+circuit-breaker macro that dynamically updates the target grid offsets. 
+4. Mismatched Server Boundary Checking: Inject a deliberately corrupted mathematical 
+state string (e.g., setting a field to a floating point fractional balance or a scientific 
+notation value like 1e+7) back through the intercepted response stream. Create 
+assertions to validate whether the frontend UI invokes a structured exception 
+boundary mechanism or silently permits a client-side corruption. 
+ 
+Q2. Cryptographic Replay Testing, Stateful Nonces & Hash-Chain API 
+Chaining (4 points) 
+● Target Playground API: https://restful-booker.herokuapp.com (or equivalent or any open 
+mock gateway, custom sandbox, or localized test server configured to handle token 
+mutations ). 
+Note for candidates: Standard public mock gateways like Restful Booker do not natively 
+issue cryptographic challenge nonces, validate custom HMAC headers, or enforce replay 
+protection. For this task, you must build or configure a localized API mock server (using 
+tools like WireMock, Postman Mock Servers, Node.js/Express, or a dedicated local 
+sandbox) that explicitly exposes these security mechanisms to test against.  
+● The AI-Proof Core: Standard GenAI tools write linear API automation flawlessly. This 
+question forces the runner to maintain state over multi-step transactions using dynamic data 
+transformations that cannot be hardcoded. 
+● Execution Specifications: 
+1. Dynamic Sequence Chaining: Execute a POST request to generate an initial 
+transaction ID wrapper. Extract the ID from the response header. 
+2. Cryptographic Nonce Injection: Submit an update PUT request to modify this newly 
+generated instance. To simulate high-security payment architectures, your script 
+must parse a server-provided challenge token from the previous step, extract a 
+variable server timestamp, and programmatically generate an explicit cryptographic 
+authentication header (X-Frugal-Mac). This must be calculated dynamically as an 
+HMAC-SHA512 string hashing a combination of the raw transaction body, a localized 
+microsecond timestamp, and a salt sequence. 
+3. The Replay Attack Vector: Within exactly 150 ms of the completion of your PUT 
+request, duplicate and resend the exact same packet payload with the identical 
+timestamp and X-Frugal-Mac token. 
+4. Assertion Layer: Assert that the backend processing node correctly identifies and 
+handles this duplicate payload as a replay attempt, dropping or gracefully rejecting 
+the query (e.g., returning HTTP 409 Conflict, 422 Unprocessable Entity, or another 
+documented error response code specific to your mock gateway configuration). If the 
+backend fails to validate the replay safety boundaries and mistakenly issues a 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+duplicated success response (such as a 200 OK or 201 Created), your framework 
+must programmatically throw a high-risk data-mutation vulnerability alert directly into 
+your execution testing logs. 
+ 
+Q3. Sealed Closed-Boundary Shadow DOM Pathfinding & Accessibility 
+Tree Refactoring (1 point) 
+● Shadow DOM Piercing: Design and describe a resilient JavaScript-based strategy (or 
+provide pseudocode/implementation where technically feasible) for locating target elements 
+within deeply nested Shadow DOM structures, especially where shadow host custom 
+elements utilize programmatically obfuscated class strings that regenerate on every page 
+reload.  
+ 
+● Prompt Architecture Task: LLMs heavily struggle to parse layout models when they cannot 
+rely on HTML markup, class lists, or static element trees. Construct a dense, expert-level 
+Chain-of-Thought (CoT) system prompt that trains an LLM to exclusively look at the 
+underlying Operating System Accessibility tree representation layout values (e.g., computing 
+paths from internal properties like nsIAccessible components, role definitions, and aria-live 
+alert-state regions), explicitly forbidding the usage of element IDs, structural absolute 
+XPaths, text content string matching, or CSS tags. 
+Section B: Core Competencies, AI Reasoning & Scenarios 
+5 Points Each. Word count recommendation: not more than 150 words per answer. 
+Q4. Architectural Critique: The Cascading Drift in Multi-Agent Synthesis 
+Pipelines 
+Analyze the conceptual architecture diagram below representing an advanced autonomous 
+engineering release loop. 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+ 
+ 
+● The Problem: In this system, Agent A modifies source files to implement an optimization 
+requirement, Agent B builds the full end-to-end regression validation suites by reading the 
+modified files, and Agent C analyzes the execution reports to issue a deployment sign-off. 
+When a critical architectural state race condition or data isolation issue is introduced by 
+Agent A, Agent B generates automated assertions that inherently codify and accept the 
+flawed behavior as the expected systemic baseline. Agent C passes the build, resulting in a 
+structural production regression. 
+● Questions to Answer: 
+1. Detail the structural system vulnerability in this multi-agent loop and explain why 
+dependency mirroring creates a severe false-positive approval chain. 
+2. Propose an external, deterministic, non-generative validation layer that enforces 
+compliance against explicit, static specifications rather than relying on inferred 
+runtime behavior. 
+Q5. Log File Analysis: Garbage Collection Leaks & Microtask Loop 
+Starvation 
+Analyze the production node container crash dump log captured during a high-stress parallel 
+performance scenario below: 
+ 
+● Questions to Answer: 
+1. Map out the sequence of events that led from socket buffer saturation to total V8 
+memory engine collapse. 
+2. Explain why typical end-to-end functional UI automated checks (which simulate user 
+interactions in low-concurrency environments) will return a clean green report, 
+providing a false sense of production readiness. 
+Q6. AI Code Safety Review & Prompt Engineering Mitigation 
+Review this flawed, AI-generated multi-tenant query resolution system module: 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+Python: 
+ 
+● Questions to Answer: 
+1. Break down how a malicious actor could leverage subtle parameter injection 
+anomalies to break through tenant-isolation borders and access adjacent data 
+spaces. 
+2. Rewrite the underlying developer system prompt used to create this function. 
+Introduce strict structural primitives, strict output schema formatting constraints, and 
+mandatory code structure rules that force the LLM to output parameterization 
+structures, regardless of user input variations. 
+Q7. Flaky Test Code Review & Clock-Drift Desynchronization in 
+Ephemeral Workers 
+Critique the following unstable end-to-end automation test suite pattern: 
+ 
+● Questions to Answer: 
+1. Detail the precise execution and hardware reasons why this logic exhibits severe 
+flakiness when processed inside a virtualized, shared-core cloud container runner 
+(such as shared GitHub Actions nodes or AWS CodeBuild instances). 
+2. Refactor this implementation script block using clean, non-blocking asynchronous 
+state loops or explicit state event observers to achieve absolute execution 
+determinism. 
+Q8. Systems Concurrency & Connection Pool Leak Mechanics under 
+Distributed Strain 
+During an integrated test execution run where 200 distributed browser runners execute concurrent 
+tests on a shared testing cluster, the backend application drops API requests and outputs the 
+following tracking error: HikariPool-1 - Connection is not available, request timed out after 30000ms. 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+● Questions to Answer: 
+1. Formulate a step-by-step profiling strategy to prove whether this issue is a product of 
+slow-running nested database locks or thread exhaustion caused by misconfigured 
+system thread-to-core ratios. 
+2. Identify the exact connection pool telemetry metrics (e.g., Active vs. Idle connections, 
+Wait Time percentiles, and Thread State metrics) needed to confirm your diagnosis. 
+Q9. Operational Ambiguity: Headless CSS Layout Tree Thread Collapses 
+Your deployment workflow reports a 100% test success rate across 1,000 automated system check 
+validations. However, your production error channel alerts you that users are looking at a 
+completely blank screen. This failure is tracked to an edge-case engine crash inside a CSS-in-JS 
+compilation loop that halts layout tree construction without creating standard HTTP status codes, 
+throwing DOM exceptions, or logging console syntax crashes. 
+● Questions to Answer: 
+1. How can a functional automation framework pass its validation checks unnoticed 
+while the application interface is unusable for users? 
+2. Propose a structural visual triage strategy and a validation framework layer (such as 
+layout tree rendering metrics or console telemetry extraction) to trap this failure 
+before deployment. 
+Q10. Next-Generation Agentic Loops: Autonomous Multi-Branch 
+Cascading Loops 
+An advanced, self-governing AI software engineering agent is integrated into your deployment 
+pipeline. It is authorized to read functional test failures, analyze error trace files, adjust application 
+source code blocks, recompile services, and re-run integration tests. During a complex 
+cross-service validation check, the agent encounters a highly volatile state, drops into an infinite 
+recursive loop, creates 85 conflicting git hotfix branches within 15 minutes, and exhausts your 
+monthly cloud development compute budget. 
+● Questions to Answer: 
+1. Design an external architectural validation layer to isolate, rate-limit, and safely 
+sandbox an autonomous agent's code write privileges. 
+2. Define the structural telemetry parameters required to flag an "agentic hallucination 
+loop" before it threatens deployment pipeline stability. 
+Q11. AST-Driven Test Selection Frameworks & Contextual Path 
+Dependency Mapping 
+Your technical organization adopts an AI-native code generation model, resulting in over 150 pull 
+requests pushed to the main repository daily. The agentic test framework continually modifies and 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+grows the automated regression suite, driving it to 4,000 integration tests per code merge. This 
+introduces an unmanageable execution queue bottleneck within the CI pipeline infrastructure. 
+● Questions to Answer: 
+1. Detail the system logic for an intelligent Test Selection Framework. How should it 
+parse Abstract Syntax Tree (AST) diff layers of incoming commits to map code 
+modifications directly to affected downstream execution pathways? 
+2. How do you design this framework to run only the minimal impacted subsets without 
+risking the omission of critical distributed component integration path coverage? 
+Q12. Self-Healing Testing Engines: Graph-Based Structural Neighbor 
+Analysis 
+An enterprise AI self-healing test execution framework encounters an absent locator string 
+#confirm-balance-wipe. Running its fuzzy structural DOM matching algorithm, the engine maps the 
+surrounding view space, locates an adjacent red button block containing the CSS tag .btn-danger, 
+assumes this represents the updated locator tag, and fires a click event—accidentally wiping out a 
+main database environment configuration cluster instead of closing a modal window. 
+● Questions to Answer: 
+1. Explain the algorithmic failures that occurred within the self-healing engine's 
+similarity calculation limits. 
+2. Design a confirmation protocol and scoring weight model using Levenshtein distance 
+calculations and graph-based DOM structural neighbor analyses to prevent 
+false-positive triggers on critical or destructive UI elements. 
+Q13. Model Context Protocol (MCP) Sandboxing: Zero-Trust Schema 
+Configurations 
+Review this highly open JSON configuration block representing a Model Context Protocol (MCP) 
+tool mapping designed to allow an autonomous coding model to query an application environment 
+terminal shell: 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+ 
+ 
+● Task: This tool mapping is insecure and grants the AI agent unconstrained root privileges. 
+Rewrite and expand this JSON schema to turn it into a zero-trust, read-only system tracking 
+tool. It must restrict the AI model to viewing only the trailing 150 lines of system log objects 
+inside a specific sub-directory path, while programmatically preventing command chaining 
+(&&, ||), subshell piping, file mutations, or arbitrary disk writes. 
+ 
+Q14. Systems Scalability: Asynchronous Log Ingestion Topographies for 
+Enterprise Triage 
+During global branch mergers, an automated triage microservice endpoint 
+(/api/v5/exception-analyzer) encounters a sudden traffic surge of 35,000 highly verbose test failure 
+payloads within a 30-second window. Each payload bundle contains extensive trace logs, 
+uncompressed base64 execution screenshots, and deep system stack logs. 
+● Questions to Answer: 
+1. Design a horizontally scalable system architecture using enterprise message 
+brokers, decoupled background worker task pools, and strategic storage layers to 
+ingest this traffic spike without loss of information. 
+2. How do you protect your internal pipeline architecture from hitting downstream LLM 
+provider token rate limits or completely exhausting internal relational database 
+connection availability during processing? 
+Q15. Distributed Tracing & Cascade Failures across Distributed Ledgers 
+An enterprise software launch sequence aborts due to an unhandled HTTP 500 Error during a 
+checkout load simulation. Review this simplified OpenTelemetry transaction span structural tree: 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+ 
+● Questions to Answer: 
+1. Isolate the exact backend microservices component causing the total transactional 
+breakdown. 
+2. Detail how distributed correlation tracking tokens map execution calls across 
+physically isolated microservice container borders. 
+3. Construct a professional, technical triage briefing sheet instructing the database 
+platform team on the precise transaction isolation levels and row-locking behaviors 
+they must adjust to eliminate this race condition. 
+Q16. Cognitive Prompt Critiques: Halting the Context Contraction in 
+Refinement Cycles 
+Analyze this ineffective, multi-turn developer prompting sequence attempting to generate a complex 
+data validation regular expression pattern: 
+● User: Write a regex to find JSON strings in my application log dumps. 
+● AI: (Provides a simple regex pattern checking basic curly braces {}) 
+● User: That doesn't work. My logs are highly nested and contain variable ISO 8601 
+timestamps at the start of every single line. 
+● AI: (Provides an adjusted, unoptimized regex pattern that completely fails on multiline log 
+blocks) 
+● User: Still throwing execution errors on multiline log payloads. Fix it and make it handle 
+deeply nested JSON arrays better. 
+● Questions to Answer: 
+1. Critique the architectural flaws in this developer's multi-turn conversational approach. 
+Explain why this specific conversational pattern leads to a progressive degradation of 
+the LLM’s context window efficiency. 
+2. Restructure this conversational interaction flow into a single, high-fidelity Few-Shot 
+Contextual Prompt or Chain-of-Thought (CoT) system instruction sequence that 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+guides an LLM to reliably output a highly optimized regular expression capable of 
+parsing multiline, nested JSON objects out of unstructured string datasets. 
+Q17. Quality Engineering Blueprint: Critical Infrastructure Data Flow 
+Distortions 
+You are building the continuous quality infrastructure for an enterprise cloud healthcare portal that 
+ingests real-time medical data streams from wearable consumer devices. This platform must remain 
+fully HIPAA-compliant and secure. 
+● Questions to Answer: 
+1. How would you divide your constrained testing team engineering resources across 
+Unit, Application Security, Consumer-Driven Contract, API Functional, Multi-Modal 
+Visual Regression, and Load testing tiers? 
+2. Map out the distinct, non-overlapping operational role each tier fulfills in ensuring 
+absolute data consistency, system durability, and framework performance during 
+severe traffic concurrency spikes. 
+Q18. OpenAPI Specification Boundary Exploitation & Semantic Attack 
+Topographies 
+Analyze the following raw OpenAPI/Swagger YAML schema definition file snippet: 
+ 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+ 
+ 
+● Questions to Answer: 
+1. If you configure an autonomous AI security mutation framework agent to scan this 
+structural schema definition, what specific boundary-value exceptions, negative 
+data-type vectors, and payload inputs must it generate to stress-test the system? 
+2. Define the exact input-verification validations and assertion parameters the test suite 
+must enforce to guarantee that the backend endpoint parsing framework cannot be 
+crashed via type-coercion bypasses, parameter-pollution exploits, or stack-overflow 
+vectors. 
+Q19. Automated Quality Release Sign-Off Gates 
+This question does not carry any marks however is compulsory. 
+In continuous delivery environments, holding traditional manual meetings for "Test Sign-Off" 
+introduces deployment bottlenecks. 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+● Questions to Answer: 
+1. Design the architectural flow and rules engine for an automated "AI-Native Sign-Off 
+Gate." 
+2. Explain how this system should ingest, weigh, and correlate distinct engineering 
+metrics (e.g., statements/branch code-coverage percentages, automated integration 
+pass histories, container security vulnerability scans, and active jira/bug tracker 
+severities) to autonomously make a deployment decision (Go/No-Go) or trigger an 
+automated rollback. 
+Q20. Closed-Loop Observability: Adaptive Production-Driven Stress 
+Testing 
+● Questions to Answer: 
+1. Explain how production runtime execution logs, error metrics, and APM tracking 
+indicators can be programmatically linked back to pre-deployment automated quality 
+engineering suites. 
+2. Describe a technical system engineering setup where an automated testing 
+framework actively consumes real-time live production platform metrics to 
+dynamically prioritize, scale up execution nodes, and launch custom chaos-injection 
+tests specifically on the internal service channels and UI paths experiencing peak 
+user traffic. 
+Behavioral & Fit Evaluation (Psychological Alignment 
+Profiles) 
+Choose only one option for each situation and record your preference in your final answer sheet. 
+Situation A: The Undocumented Legacy Crash 
+An undocumented, business-critical legacy payment module crashes inside your staging 
+environment 4 hours before a major product release. The engineer who wrote it left the organization 
+last month. 
+● Choice i: I isolate the module, set up a local sandbox container, trace through the execution 
+logs line-by-line, and consult the underlying system specifications to write a clean, long-term 
+structural fix. 
+● Choice ii: I apply my core software engineering instincts to implement an immediate, 
+resilient error-handling wrapper around the failing module to safely bypass the crash 
+condition, stabilize the release pipeline, and defer deep internal refactoring until a 
+post-launch sprint. 
+Situation B: Autonomous AI Agent Alignment Conflicts 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+You are configuring an AI developer agent to write functional automation scripts. The agent 
+continuously writes highly performant, passing code, but structures the automation code using 
+non-standard design patterns that violate your internal engineering conventions. 
+● Choice i: I pause the agent's deployment loop, perform a deep audit of the system prompt 
+architecture, and embed strict structural constraints and stylistic linting rules to enforce 
+absolute compliance with team conventions. 
+● Choice ii: I accept the alternative code architecture since the generated test suites provide 
+verified system test coverage and run flawlessly, adapting our team's internal pipeline 
+reviewers to accommodate Al-optimized structures. 
+Situation C: Technical Ambiguity vs. Speed to Market 
+Your product manager requests a complex, highly speculative real-time analytics feature. The 
+underlying technical requirements and data models are highly ambiguous and changing daily. 
+● Choice i: I block out dedicated focus time to build comprehensive conceptual models, map 
+out formal data interaction flows, and resolve structural ambiguities prior to writing the first 
+automation test case or code block. 
+● Choice ii: I deploy a simple end-to-end prototype structure immediately into the 
+environment, using live system executions and iterative test failures to dynamically discover 
+the true requirements and refine the code architecture on the fly. 
+Situation D: The Code-Coverage Metric Divergence 
+Your engineering director sets a strict metric requiring 95% statement code coverage across all 
+modules before a release can go live. You notice that your team is beginning to write superficial unit 
+tests that satisfy the 95% metric without actually verifying critical edge-case system reliability 
+behaviors. 
+● Choice i: I proactively raise the issue, challenge the absolute coverage metric, and 
+advocate for shifting the team's focus toward deeper contract, mutation, and integration 
+testing frameworks. 
+● Choice ii: I implement automated script helpers to generate the required structural code 
+coverage blocks to satisfy the management metric, ensuring our deployment velocity 
+remains high while relying on my personal integration suites to catch real bugs. 
+Q21. Professional Technical Article Task 
+Write an analytical, technical, and highly structured engineering article on ONE of the options below. 
+Your write-up must be between 750 and 1500 words, utilize clear Markdown formatting, remain 
+completely free of uncredited plagiarism, and provide real-world architectural design trade-offs: 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+● Topic A: Architectural Chaos: Engineering Asynchronous Network Interception and 
+Fault-Injection Frameworks inside Playwright CI/CD Pipelines. 
+● Topic B: Securing the AI Workspace: Designing Restrictive Model Context Protocol (MCP) 
+Sandboxes to Prevent Arbitrary Code Executions by Autonomous Developer Agents. 
+● Topic C: Defeating the Flakiness Monster: A Deep Dive into State Polling, Explicit 
+Synchronizations, and Memory Leak Identifications inside Micro-Frontend Automation. 
+● Topic D: Algorithmic Self-Healing Test Runners: Implementing DOM Structural Levenshtein 
+Distance and Neighbor Graph Mapping Algorithms for Dynamic UI Locators. 
+Q22. Profile & Technical Portfolio Compilation (Compulsory) 
+1. Provide your professional credentials and portfolio links for review: 
+○ Full Name: 
+○ LinkedIn Profile Link: 
+○ Resume Download Link (PDF Format): 
+○ Technical Repositories & Profiles (GitHub, LeetCode, HackerRank, etc.): 
+○ Outstanding System Projects (Links to live application URLs, Streamlit/Gumroad 
+deployments, or public code repos): 
+2. Social Engagement Task: 
+○ a. Visit and follow Frugal Testing and BuildNexTech on our official social channels. 
+Engage with our content by reading, liking, sharing, or providing comments with your 
+direct industry perspectives. 
+○ b. Required Proof: Include screenshots confirming you have followed and engaged 
+with the platforms in your final Word document: 
+■ LinkedIn  
+1. Frugal Testing: https://www.linkedin.com/company/frugaltesting/ 
+2. Rupesh Garg: https://www.linkedin.com/in/rupeshgarg/ 
+3. Bharti Garg: https://www.linkedin.com/in/bharti81/ 
+4. LinkedIn (BNXT): https://www.linkedin.com/company/buildnextech/ 
+5. LinkedIn Newsletter: 
+https://www.linkedin.com/newsletters/7142392448583876608/ 
+■ Facebook: https://www.facebook.com/FrugalTest 
+■ Instagram: https://instagram.com/frugaltesting 
+■ YouTube: 
+https://www.youtube.com/channel/UCjikgYGfeqU4ZPKQNm1V5tg/featured 
+■ Website: https://frugaltesting.com/ & https://buildnextech.com/ 
+Q23. Video Evaluation Presentation (Video CV) 
+Prepare a high-impact, professional video presentation covering the following parameters. Maintain 
+a clear, articulate, and confident delivery. 
+● Duration: Exactly 2 to 3 minutes. 
+Frugal Testing Copyright 2026 
+ 
+ 
+
+Frugal Testing AI-Native Software Engineer Intern 
+● Core Prompts to Address: 
+1. How do you redefine the role of an AI-Native Software Engineering professional in an 
+era where generative AI models can instantly generate functional code layouts and 
+test scripts? 
+2. Describe a complex technical project, structural system failure, or hackathon 
+challenge where you had to engineer a solution around undocumented system 
+behaviors, unhandled memory leaks, or unstable network layers. 
+3. How do you balance the use of generative AI tools (such as ChatGPT, Gemini, or 
+Claude) to accelerate your development workflows without introducing security 
+vulnerabilities, context fragmentation, or blind dependencies into your source 
+repositories? 
+4. If modern generative AI tools were completely unavailable to you, how would you 
+systematically approach a highly ambiguous technical problem and engineer its 
+solution from scratch? Explain using concrete examples of past debugging or 
+architectural experiences. 
+ 
+ 
+Frugal Testing Copyright 2026 
+ 
+ 

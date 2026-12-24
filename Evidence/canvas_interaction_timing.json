@@ -1,0 +1,19 @@
+{
+  "scenario": "dc838b2b95af408d8155687d11ac3e2b",
+  "timestamps_ms": {
+    "hover": 1604.2999999970198,
+    "drag_start": 1607.3999999985099,
+    "drag_complete": 1625.8999999985099,
+    "last_grey": 1555.1000000014901,
+    "first_active": 1573.7999999970198,
+    "final_validation": 1592,
+    "click_dispatch": 1633.2999999970198,
+    "acceptance": 1633.6000000014901
+  },
+  "intervals_ms": {
+    "active_to_validation": 18.200000002980232,
+    "validation_to_click": 41.29999999701977,
+    "validation_to_acceptance": 41.600000001490116,
+    "active_to_click": 59.5
+  }
+}

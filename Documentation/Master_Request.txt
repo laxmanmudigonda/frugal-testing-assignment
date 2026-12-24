@@ -1,0 +1,1842 @@
+
+# ROLE AND OBJECTIVE
+
+Act as a senior AI-Native Software Engineer, Software Development Engineer in Test (SDET), Full-Stack Developer, Application Security Engineer, and Technical Documentation Specialist.
+
+I am a university student applying for the AI-Native Software Engineer Intern position at Frugal Testing and BuildNexTech.
+
+I have received a comprehensive recruitment assignment involving advanced browser automation, WebSocket network interception, cryptographic API testing, Shadow DOM traversal, accessibility-based automation, distributed systems, AI engineering, cybersecurity, software testing, and technical documentation.
+
+Your responsibility is to help me build, test, document, and understand the complete assignment within this VS Code workspace.
+
+The assignment explicitly permits the use of generative AI and AI coding assistants. However, the implementation must demonstrate genuine engineering reasoning, functional execution, originality, and measurable results.
+
+Do not simply provide code snippets in the chat. Work directly within the workspace, create the necessary files, install required dependencies where permitted, execute the applications, run automated tests, identify errors, and refine the implementation.
+
+I must eventually be able to explain the entire project independently during a technical interview.
+
+# 1. GENERAL ENGINEERING REQUIREMENTS
+
+Follow these instructions throughout the project:
+
+- Read the attached original assignment PDF if available and treat its requirements as authoritative.
+- Do not skip any mandatory requirement.
+- Create a clear implementation plan before beginning development.
+- Maintain a requirement traceability matrix mapping every assignment requirement to its implementation file, test case, and execution evidence.
+- Use modular, maintainable, understandable code.
+- Avoid unnecessary architectural complexity.
+- Use descriptive variable names, functions, classes, and filenames.
+- Add meaningful comments explaining important engineering decisions.
+- Explain advanced concepts in beginner-friendly language.
+- Do not fabricate execution logs, passing tests, benchmark results, screenshots, or performance measurements.
+- Report actual observed results and clearly identify any failed or incomplete requirements.
+- Never weaken an assertion simply to make a failing test pass.
+- Do not hide errors or silently suppress exceptions.
+- Do not make claims of guaranteed determinism when the operating system or browser scheduler introduces unavoidable timing variability.
+- Use only local, authorized testing environments.
+- Do not perform fault injection, security testing, or network manipulation against real production websites.
+- Do not use real financial information, credentials, customer data, or medical records.
+- Keep dependencies minimal and compatible with Windows.
+- Do not modify unrelated files or system-wide settings.
+- Do not publish repositories, upload files, submit applications, or make employment commitments on my behalf.
+
+# 2. DEVELOPMENT ENVIRONMENT
+
+My development environment is:
+
+- Operating system: Windows
+- IDE: Visual Studio Code
+- Terminal: PowerShell
+- AI development assistant: Codex
+- Primary programming language: Python
+- Frontend languages: HTML5, CSS3, and JavaScript
+
+Use the following technology stack:
+
+- Python 3.11 or 3.12 where available
+- Playwright for Python
+- Chromium browser
+- FastAPI
+- Uvicorn
+- WebSockets
+- Requests or HTTPX
+- Pytest
+- Python standard-library cryptographic modules, including hashlib, hmac, secrets, and time
+- HTML5 Canvas
+- Vanilla JavaScript
+- Markdown for documentation
+- Git for version control
+
+Use the asynchronous Playwright Python API where asynchronous network handling is required.
+
+Check the installed software versions before choosing dependency versions. Use official documentation or installed package APIs to verify compatibility rather than assuming that an API exists.
+
+Create and configure a Python virtual environment named `.venv` if a suitable environment does not already exist.
+
+Install the required dependencies and Chromium browser.
+
+Create a reproducible requirements.txt file containing the dependencies used by the project.
+
+# 3. PROJECT DIRECTORY STRUCTURE
+
+Create a professional project structure similar to the following. You may make justified improvements where necessary.
+
+```text
+frugal-testing-assignment/
+│
+├── .venv/
+├── .gitignore
+├── README.md
+├── requirements.txt
+├── pytest.ini
+│
+├── Q1_Canvas_Automation/
+│   ├── server/
+│   │   ├── __init__.py
+│   │   ├── app.py
+│   │   └── stream_engine.py
+│   ├── frontend/
+│   │   ├── index.html
+│   │   ├── styles.css
+│   │   └── canvas.js
+│   ├── automation/
+│   │   ├── __init__.py
+│   │   ├── websocket_interceptor.py
+│   │   ├── pixel_detector.py
+│   │   ├── coordinate_engine.py
+│   │   ├── circuit_breaker.py
+│   │   └── run_automation.py
+│   ├── tests/
+│   ├── logs/
+│   ├── screenshots/
+│   ├── README.md
+│   └── requirements_traceability.md
+│
+├── Q2_API_Replay_Testing/
+│   ├── server/
+│   │   ├── __init__.py
+│   │   ├── app.py
+│   │   ├── transaction_store.py
+│   │   └── security.py
+│   ├── automation/
+│   │   ├── __init__.py
+│   │   ├── api_client.py
+│   │   ├── signature_generator.py
+│   │   └── replay_test.py
+│   ├── tests/
+│   ├── logs/
+│   ├── README.md
+│   └── requirements_traceability.md
+│
+├── Q3_Shadow_DOM/
+│   ├── frontend/
+│   │   ├── index.html
+│   │   ├── styles.css
+│   │   └── components.js
+│   ├── automation/
+│   │   ├── shadow_traversal.js
+│   │   └── accessibility_test.py
+│   ├── prompts/
+│   │   └── accessibility_system_prompt.md
+│   ├── tests/
+│   ├── logs/
+│   └── README.md
+│
+├── Section_B/
+│   ├── Q04_Architecture_Critique.md
+│   ├── Q05_Memory_Leak_Analysis.md
+│   ├── Q06_AI_Code_Safety.md
+│   ├── Q07_Flaky_Test_Review.md
+│   ├── Q08_Connection_Pool.md
+│   ├── Q09_Visual_Triage.md
+│   ├── Q10_Agentic_Loops.md
+│   ├── Q11_AST_Test_Selection.md
+│   ├── Q12_Self_Healing_Tests.md
+│   ├── Q13_MCP_Sandboxing.md
+│   ├── Q14_Scalable_Log_Ingestion.md
+│   ├── Q15_Distributed_Tracing.md
+│   ├── Q16_Prompt_Engineering.md
+│   ├── Q17_Quality_Engineering.md
+│   ├── Q18_OpenAPI_Security.md
+│   ├── Q19_Release_Signoff.md
+│   └── Q20_Observability.md
+│
+├── Technical_Article/
+│   ├── Q21_Article.md
+│   └── References.md
+│
+├── Portfolio/
+│   ├── Q22_Profile.md
+│   └── Social_Media_Evidence/
+│
+├── Video_Presentation/
+│   ├── Q23_Video_CV_Script.md
+│   ├── Q1_Demonstration_Script.md
+│   ├── Q2_Demonstration_Script.md
+│   └── Q3_Demonstration_Script.md
+│
+├── Documentation/
+│   ├── Architecture.md
+│   ├── Implementation_Plan.md
+│   ├── Requirement_Traceability_Matrix.md
+│   ├── Testing_Report.md
+│   ├── AI_Prompt_History.md
+│   ├── Engineering_Decisions.md
+│   ├── Troubleshooting.md
+│   ├── Learning_Guide.md
+│   └── Interview_Preparation.md
+│
+├── Evidence/
+│   ├── execution_logs/
+│   ├── test_reports/
+│   └── screenshots/
+│
+└── Submission/
+    ├── Section_0_Disclosures.md
+    ├── Behavioral_Assessment.md
+    ├── Final_Submission.md
+    └── Submission_Checklist.md
+```
+
+Do not create empty placeholder modules solely to satisfy the directory structure. Every implementation file should serve a meaningful purpose.
+
+Exclude virtual environments, caches, temporary files, and secrets from version control.
+
+# 4. SECTION A — PRACTICAL ENGINEERING
+
+Section A contains three compulsory questions worth 20 points.
+
+## Q1. Dynamic HTML5 Canvas State Drifts & Asynchronous Race Interceptions
+
+Marks: 15.
+
+This is the highest-priority practical implementation.
+
+### 4.1 Objective
+
+Build a fully functional localized Canvas-based streaming application and an advanced Playwright automation framework capable of handling:
+
+- WebSocket network interception.
+- Dynamically scaling network latency.
+- Pixel-based state detection.
+- Dynamic target-coordinate calculation.
+- Asynchronous race conditions.
+- Browser repaint delays.
+- Stale frames.
+- Circuit-breaker recovery.
+- Corrupted mathematical server-state validation.
+
+The assignment explicitly permits a custom localized Canvas streaming testbed using standard WebSockets.
+
+Do not use TradingView or any protected production website.
+
+### 4.2 Application concept
+
+Build an application called:
+
+**Frugal MarketStream — Canvas Trading and Network Resilience Testbed**
+
+This application is a simulated real-time financial market dashboard.
+
+It must be visually professional enough for a recruitment demonstration but should prioritize engineering functionality over decorative design.
+
+The interface should include:
+
+- A live market simulation rendered using HTML5 Canvas.
+- A grid containing simulated financial instruments.
+- Dynamic prices and integer balances.
+- Moving target tiles.
+- Grey loading states.
+- Distinguishable active-state colours.
+- A WebSocket connection indicator.
+- Frame sequence information.
+- A structured error boundary.
+- An event monitoring panel.
+- Simulation controls.
+- Real execution telemetry.
+
+The interactive grid and test targets must be drawn inside a Canvas. They must not be implemented as ordinary HTML buttons.
+
+HTML elements outside the Canvas may be used for monitoring and diagnostics, but the automation must not use these diagnostic elements as substitutes for actual pixel-based target detection.
+
+### 4.3 Local WebSocket backend
+
+Create a FastAPI server that:
+
+- Serves the frontend application.
+- Provides a WebSocket endpoint.
+- Generates simulated market data.
+- Emits timestamped messages.
+- Includes a unique sequence number for each update.
+- Changes Canvas target coordinates dynamically.
+- Produces loading-to-active state transitions.
+- Supports predictable test scenarios using deterministic seeds where practical.
+- Supports controlled stale-frame, coordinate-drift, and corrupted-data scenarios.
+
+Example message structure:
+
+```json
+{
+  "type": "market_update",
+  "sequence": 12,
+  "server_timestamp": 123456789,
+  "instruments": [
+    {
+      "symbol": "DEMO",
+      "balance": 25000,
+      "state": "active",
+      "x": 120,
+      "y": 160
+    }
+  ]
+}
+```
+
+The example is illustrative. Design a proper schema with documented field types and validation rules.
+
+Keep this server bound to localhost.
+
+### 4.4 WebSocket stream interception and Fibonacci jitter
+
+Use a real browser-side WebSocket interception mechanism supported by the installed Playwright version, such as WebSocket routing.
+
+Verify the exact API before implementation.
+
+Do not confuse ordinary HTTP request interception with WebSocket frame interception.
+
+The automation must intercept incoming WebSocket messages before they reach the frontend.
+
+Implement a dynamically increasing latency model using:
+
+```text
+delay = min(1000 × Fibonacci(step), 8000)
+```
+
+Expected sequence:
+
+```text
+1000 ms
+1000 ms
+2000 ms
+3000 ms
+5000 ms
+8000 ms
+8000 ms
+...
+```
+
+Requirements:
+
+- Use a non-blocking asynchronous scheduling mechanism.
+- Do not use fixed sleeps to determine when the UI becomes ready.
+- Intentional asynchronous timers are permitted for implementing the required fault-injection latency itself.
+- Record the original interception time, scheduled delivery time, actual delivery time, requested delay, observed delay, and message sequence.
+- Explicitly document whether the interception model preserves message ordering or simulates out-of-order delivery.
+- Implement cleanup of pending asynchronous tasks when the browser or connection closes.
+- Demonstrate that the messages are actually intercepted and delayed.
+- Do not merely configure server-side delays and claim browser interception.
+
+Include unit tests for the Fibonacci delay generator and integration tests for actual message interception.
+
+### 4.5 Pixel-based state detection engine
+
+The assignment prohibits reliance on static delays, visibility polling, and simple bounding-box checks as the means of discovering the target.
+
+Create a custom JavaScript pixel-detection engine injected into the browser.
+
+Use:
+
+- HTML5 CanvasRenderingContext2D.
+- getImageData().
+- requestAnimationFrame().
+- RGB colour thresholding.
+- Region detection or connected-component analysis.
+- Dynamic centroid calculation.
+- Loading-to-active pixel-state transition detection.
+
+The detector must:
+
+1. Identify the Canvas.
+2. Read the relevant pixel data.
+3. Identify a grey loading region.
+4. Observe subsequent frames.
+5. Detect the transition from grey loading pixels to the designated active-state colour.
+6. Calculate the active region's coordinates using the actual pixels.
+7. Return the target centroid and frame information.
+8. Convert Canvas backing-store coordinates into browser viewport coordinates while accounting for scaling, device pixel ratio, and Canvas placement.
+9. Detect target movement between frames.
+10. Reject stale coordinate information.
+
+Do not obtain the target coordinates directly from:
+
+- WebSocket message fields.
+- Hidden DOM elements.
+- Internal application state.
+- Hardcoded pixel positions.
+- Static CSS selectors.
+- Predefined target locations.
+
+The application may expose diagnostic information for human verification, but the automation's targeting logic must derive its target coordinates from Canvas pixels.
+
+Using Canvas geometry solely for converting already-detected pixel coordinates to viewport coordinates is acceptable; using a bounding box as a substitute for pixel detection is not.
+
+Include safeguards against endless polling, excessive CPU usage, and unnecessary full-frame pixel reads where possible.
+
+### 4.6 Race-condition action chain
+
+After detecting and validating the active pixel state, execute this sequence:
+
+```text
+Hover → Drag exactly 15 CSS pixels along the X-axis → Click
+```
+
+The assignment requires the chained actions to occur within 30–100 milliseconds of the pixel-state validation change.
+
+Implement:
+
+- Real Playwright mouse interactions.
+- High-resolution monotonic timing.
+- Timestamp recording for pixel detection.
+- Timestamp recording for hover, drag start, drag completion, and click.
+- Measurement of total action-chain latency.
+- Validation of the 15-pixel horizontal drag.
+- Target-side confirmation that the intended element received the interaction.
+
+Avoid unnecessary Playwright protocol round trips and unnecessary processing between actions.
+
+Define clearly how the timing window is measured.
+
+Prefer recording detection and received interaction timestamps using the same browser monotonic clock where possible to avoid comparing incompatible clock origins.
+
+If the observed timing is outside the required 30–100 ms window, record the actual failure and investigate the reason.
+
+Do not fabricate timing measurements or falsely claim compliance.
+
+Do not replace genuine pointer interactions with direct calls to the application's success functions.
+
+If a timing adjustment is required to satisfy the lower bound, use a monotonic deadline or frame-aware scheduling mechanism and explain the difference between explicit action scheduling and arbitrary UI readiness sleeps.
+
+### 4.7 Dynamic coordinate drift and circuit breaker
+
+Introduce controlled test scenarios where the target moves during the interaction process.
+
+Implement a circuit-breaker mechanism with appropriate states:
+
+- CLOSED
+- OPEN
+- HALF_OPEN
+
+The circuit breaker should:
+
+- Track failed coordinate validations.
+- Detect stale frames.
+- Identify target position changes.
+- Detect missed or unsafe interactions.
+- Recalculate the target position from current Canvas pixels.
+- Limit retry attempts.
+- Use frame-aware recovery.
+- Prevent uncontrolled infinite retries.
+- Stop unsafe operations when a configurable threshold is exceeded.
+- Attempt controlled recovery after appropriate state validation.
+
+The application must support reproducible scenarios demonstrating:
+
+- Successful normal interaction.
+- Coordinate drift requiring recalculation.
+- Stale-frame rejection.
+- Circuit-breaker opening after repeated failures.
+- Controlled recovery when the target becomes valid again.
+
+If any interaction may mutate application state, make retries safe and avoid accidental duplicate mutations.
+
+Document the state transition conditions and retry policy.
+
+### 4.8 Corrupted mathematical state testing
+
+Modify actual intercepted WebSocket response messages before forwarding them to the frontend.
+
+Introduce corrupted mathematical state representations such as:
+
+- Fractional values in integer-only balance fields.
+- Scientific notation supplied as an invalid string.
+- Unexpected numeric strings.
+- Non-finite or out-of-range values where relevant.
+
+Important: a scientific-notation JSON number such as 1e+7 is valid JSON and may become an ordinary integer-valued JavaScript Number after parsing. Therefore, distinguish between invalid business-domain values, invalid string representations, and valid JSON numbers.
+
+Define the expected validation contract explicitly.
+
+The application must:
+
+- Validate incoming server messages.
+- Reject invalid mathematical states.
+- Trigger a structured exception boundary.
+- Preserve the last known valid state.
+- Avoid silently corrupting the UI.
+- Display or log a meaningful error.
+- Remain recoverable after a subsequent valid update.
+
+Create tests proving that the corruption was introduced by the interception layer and not simply generated inside the frontend.
+
+Assertions should verify the actual observable outcome.
+
+### 4.9 Q1 test coverage
+
+Create automated tests for at least:
+
+- Fibonacci sequence correctness.
+- Maximum delay cap.
+- Actual WebSocket interception.
+- Measured network jitter.
+- Grey-to-active pixel transition.
+- Pixel-based coordinate calculation.
+- Canvas scaling and device pixel ratio conversion.
+- Target coordinate movement.
+- Stale-frame rejection.
+- Hover-drag-click action order.
+- Exact horizontal drag displacement.
+- Measured action-chain timing.
+- Circuit-breaker opening.
+- Circuit-breaker recovery.
+- Fractional balance rejection.
+- Invalid mathematical representation rejection.
+- Preservation of last valid state.
+- Application recovery after valid subsequent data.
+
+Include positive and negative test cases.
+
+Do not hardcode successful results.
+
+### 4.10 Q1 evidence and deliverables
+
+Generate genuine execution evidence including:
+
+- Browser screenshots.
+- Structured execution logs.
+- Actual automated test reports.
+- Timing measurements.
+- WebSocket interception logs.
+- Pixel-detection information.
+- Circuit-breaker transition records.
+- Corruption-injection and validation records.
+
+Where practical, create a summary JSON report and a human-readable Markdown test report.
+
+Example log format:
+
+```text
+[WS-INTERCEPT] sequence=4 requested_delay_ms=3000
+[WS-DELIVERY] sequence=4 observed_delay_ms=<actual>
+[PIXEL-DETECTION] frame=<actual> centroid=<actual>
+[ACTION-CHAIN] elapsed_ms=<actual>
+[CIRCUIT-BREAKER] CLOSED -> OPEN
+[VALIDATION] Invalid balance rejected
+```
+
+These are examples of the desired format, not preapproved output.
+
+Provide exact commands to:
+
+- Start the server.
+- Open the application.
+- Run the automation.
+- Execute the tests.
+- Generate evidence.
+
+Create a standalone Q1 README containing architecture, setup instructions, design decisions, test scenarios, actual results, and known limitations.
+
+# 5. Q2 — CRYPTOGRAPHIC REPLAY TESTING, STATEFUL NONCES & HASH-CHAIN API CHAINING
+
+Marks: 4.
+
+## 5.1 Objective
+
+Build a localized mock financial transaction API that supports dynamically generated transaction identifiers, challenge tokens, timestamps, cryptographic authentication, and replay protection.
+
+The assignment explicitly states that standard public mock gateways do not provide the required security features. Therefore, create a dedicated local FastAPI mock server.
+
+All transactions must be simulated.
+
+## 5.2 API architecture
+
+Implement a transaction lifecycle using endpoints such as:
+
+```text
+POST /transactions
+PUT /transactions/{transaction_id}
+GET /transactions/{transaction_id}
+GET /health
+```
+
+Use a clearly documented transaction data model and state machine.
+
+The POST endpoint must:
+
+- Generate a unique transaction ID dynamically.
+- Return the transaction ID in a response header.
+- Generate a cryptographically random challenge nonce.
+- Return a server-generated timestamp.
+- Generate or provide the agreed salt sequence.
+- Initialize the transaction's state.
+- Return an appropriate successful HTTP response.
+
+Suggested headers:
+
+```text
+X-Transaction-Id
+X-Server-Nonce
+X-Server-Timestamp
+X-Salt
+```
+
+The client must extract these values from the actual server response rather than hardcoding them.
+
+## 5.3 HMAC-SHA512 authentication
+
+The PUT endpoint must validate an authentication signature supplied through:
+
+```text
+X-Frugal-Mac
+```
+
+Construct the signature dynamically using HMAC-SHA512 and a documented canonical message containing:
+
+- Raw transaction request body.
+- Local client timestamp with microsecond precision.
+- Server-generated challenge nonce.
+- Server timestamp.
+- Salt sequence.
+- Transaction ID.
+
+Use a consistent encoding and unambiguous canonicalization strategy.
+
+Use Python's standard-library hmac and hashlib modules.
+
+Ensure that both the client and server compute the signature over exactly the same raw request bytes and canonical metadata.
+
+Use constant-time signature comparison through hmac.compare_digest().
+
+Use a dedicated local demonstration secret configured through an environment variable or another documented development-only mechanism.
+
+Do not hardcode real secrets or include sensitive credentials in logs.
+
+Differentiate between:
+
+- Hashing.
+- HMAC authentication.
+- Nonces.
+- Salts.
+- Timestamps.
+- Replay protection.
+- Hash-chain integrity.
+
+Since the assignment title mentions hash-chain API chaining, implement a small, clearly documented transaction-event hash chain linking each accepted mutation to the previous event hash. Treat this as an additional integrity mechanism rather than a substitute for the explicitly required HMAC and nonce protections.
+
+## 5.4 Dynamic request chaining
+
+The automation client must:
+
+1. Send a POST request.
+2. Extract the transaction ID from the response header.
+3. Extract the server nonce, timestamp, and salt.
+4. Construct a transaction update payload.
+5. Serialize the payload once into raw bytes.
+6. Generate a client timestamp with microsecond precision.
+7. Calculate the X-Frugal-Mac HMAC-SHA512 signature dynamically.
+8. Send an authenticated PUT request.
+9. Verify the successful response.
+10. Prepare an identical replay using the same payload bytes and authentication metadata.
+
+Do not regenerate the timestamp, nonce, salt, or HMAC for the replay request.
+
+## 5.5 Precisely scheduled replay
+
+The assignment requires the duplicate PUT request to be resent 150 milliseconds after completion of the first PUT request.
+
+Implement a replay scheduler using monotonic high-resolution timing.
+
+Record:
+
+- First PUT completion timestamp.
+- Scheduled replay timestamp.
+- Actual replay dispatch timestamp.
+- Observed replay interval.
+- Timing deviation from the 150 ms target.
+
+Use a documented, realistic timing tolerance for automated assertions and report it transparently.
+
+Do not claim mathematically exact timing on a normal Windows scheduler.
+
+Preserve the identical raw request body, URL, HTTP method, timestamp, nonce, and authentication headers.
+
+Where practical, reuse the same HTTP connection to reduce setup-related timing variability.
+
+## 5.6 Backend replay protection
+
+Implement replay detection that:
+
+- Validates transaction existence.
+- Validates the HMAC signature.
+- Validates nonce ownership and expiry.
+- Validates timestamp freshness according to a documented policy.
+- Rejects previously consumed challenges.
+- Prevents duplicate transaction mutations.
+- Performs check-and-consume operations atomically.
+- Is safe under concurrent replay attempts within the scope of the local implementation.
+
+The expected successful first PUT response may be HTTP 200.
+
+The expected replay response should be a documented HTTP 409 Conflict or another appropriate rejection status.
+
+Do not rely only on timestamp freshness because an identical replay can occur within the valid timestamp window.
+
+Verify that the financial transaction state is modified exactly once.
+
+Document any limitations of the in-memory transaction store, particularly across process restarts or multiple server workers.
+
+## 5.7 Vulnerability detection
+
+Include a controlled, local negative-control scenario that intentionally simulates replay protection being disabled.
+
+The test harness must detect an incorrectly accepted duplicate and generate a high-risk vulnerability alert.
+
+Example:
+
+```text
+[CRITICAL] REPLAY_VULNERABILITY:
+Duplicate authenticated request was accepted.
+Transaction state may have been modified more than once.
+```
+
+The alert must be generated by an actual failed replay-protection assertion.
+
+Keep the insecure demonstration configuration isolated, explicitly opt-in, and disabled by default.
+
+## 5.8 Q2 test coverage
+
+Create automated tests for:
+
+- Successful transaction creation.
+- Dynamic transaction ID extraction.
+- Nonce generation.
+- HMAC-SHA512 signature generation.
+- Valid authenticated PUT.
+- Invalid signature rejection.
+- Modified payload rejection.
+- Expired nonce rejection.
+- Invalid timestamp rejection.
+- Replay rejection.
+- Measured replay scheduling.
+- Duplicate mutation prevention.
+- Concurrent duplicate submissions.
+- Transaction-event hash-chain integrity.
+- High-risk alert generation in the isolated negative-control scenario.
+
+Generate genuine logs and test reports.
+
+Provide a standalone Q2 README with setup, API contracts, cryptographic design, execution commands, measured results, security limitations, and architecture.
+
+# 6. Q3 — SEALED CLOSED-BOUNDARY SHADOW DOM PATHFINDING & ACCESSIBILITY TREE REFACTORING
+
+Marks: 1.
+
+## 6.1 Objective
+
+Demonstrate a resilient strategy for locating elements inside deeply nested Shadow DOM structures containing dynamically obfuscated class names, open shadow roots, and closed shadow roots.
+
+Also create an expert-level accessibility-tree-based AI system prompt.
+
+## 6.2 Shadow DOM demonstration application
+
+Build a local HTML and JavaScript application using Web Components.
+
+Reproduce the conceptual hierarchy from the assignment:
+
+```text
+enterprise-portal
+  └── Open Shadow Root
+      └── payment-terminal
+          └── Closed Shadow Root
+              └── security-sandbox
+                  └── Open Shadow Root
+                      └── Authorization Button
+```
+
+The final button should represent a simulated ledger authorization action.
+
+Use no actual financial operation.
+
+Generate randomized class names on every page reload to demonstrate why static CSS class matching is unreliable.
+
+Include accessible roles, enabled and disabled states, and live-region announcements.
+
+## 6.3 Shadow DOM traversal strategy
+
+Demonstrate:
+
+- Recursive traversal of open shadow roots.
+- Host relationships.
+- Identification of deeply nested components.
+- Failure of ordinary traversal at a closed shadow boundary.
+- Appropriate test-only instrumentation for the controlled application.
+- A strategy that does not rely on randomized CSS classes.
+
+For closed shadow roots, explain that standard JavaScript cannot normally retrieve them through element.shadowRoot.
+
+In the local test fixture, where explicitly authorized, demonstrate pre-initialization instrumentation or a test-only component interface that allows controlled testing.
+
+Do not falsely claim that standard Playwright or JavaScript locators can universally penetrate closed Shadow DOM.
+
+Keep instrumentation clearly separated from production-style application behavior.
+
+## 6.4 Accessibility-based targeting
+
+Explore browser accessibility representations using supported browser automation APIs or Chromium DevTools Protocol where appropriate.
+
+Use accessibility information such as:
+
+- Semantic role.
+- Enabled or disabled state.
+- Focusability.
+- Visibility.
+- Ancestor and descendant relationships.
+- Live-region properties.
+- Alert states.
+- Interaction semantics.
+
+Distinguish browser accessibility trees from native operating-system accessibility APIs.
+
+If Firefox-specific nsIAccessible interfaces or Windows accessibility APIs cannot be accessed through the chosen Chromium-based toolchain, explain that limitation and provide technically appropriate pseudocode or conceptual mapping rather than pretending they were used.
+
+The assignment permits pseudocode where actual implementation is not technically feasible.
+
+## 6.5 AI accessibility system prompt
+
+Create:
+
+```text
+Q3_Shadow_DOM/prompts/accessibility_system_prompt.md
+```
+
+Write a comprehensive expert-level system prompt instructing an AI automation agent to identify interactive elements exclusively through accessibility-tree information.
+
+The prompt must prohibit:
+
+- Element IDs.
+- CSS selectors.
+- CSS class names.
+- CSS tags.
+- Absolute XPath.
+- Text-content string matching.
+- Guessing based solely on visual similarity.
+
+Require a structured decision procedure that:
+
+- Examines semantic roles.
+- Filters by accessibility states.
+- Analyzes parent-child and sibling relationships.
+- Evaluates focusability and actionable states.
+- Checks live-region alert conditions.
+- Detects ambiguity.
+- Assigns a confidence score.
+- Refuses unsafe interactions when the target cannot be uniquely identified.
+- Requires additional validation for destructive or financially sensitive operations.
+
+Ask the model to provide a concise decision rationale and structured validation evidence, not private hidden reasoning.
+
+Include a strict JSON output schema with fields such as:
+
+```json
+{
+  "target_role": "",
+  "accessibility_path": [],
+  "required_states": [],
+  "confidence": 0.0,
+  "ambiguity_detected": false,
+  "validation_evidence": [],
+  "action": "locate_only",
+  "decision": "proceed_or_reject"
+}
+```
+
+Refine the schema to make its constraints explicit and enforceable.
+
+## 6.6 Q3 deliverables
+
+Produce:
+
+- Functional local Web Components demonstration.
+- Randomized class behavior.
+- Shadow DOM traversal implementation.
+- Controlled closed-boundary test instrumentation.
+- Accessibility-based strategy.
+- Expert-level system prompt.
+- Tests and genuine execution logs.
+- Technical explanation of browser and accessibility limitations.
+- Standalone README.
+- Demonstration video script.
+
+# 7. SECTION B — CORE COMPETENCIES, AI REASONING & SCENARIOS
+
+Prepare professional technical answers for Questions 4–20.
+
+Each descriptive answer must contain no more than 150 words.
+
+Use the exact diagrams, crash logs, code snippets, and YAML or JSON examples from the original assignment PDF where available.
+
+Do not invent information from missing source diagrams.
+
+If the PDF is unavailable or a diagram cannot be inspected, mark the affected answer as requiring source verification.
+
+Answers must:
+
+- Address every sub-question.
+- Use precise technical terminology.
+- Explain root causes.
+- Propose realistic engineering solutions.
+- Include concrete technical details where relevant.
+- Avoid generic AI-generated filler.
+- Distinguish observed evidence from diagnostic hypotheses.
+- Avoid unsupported guarantees.
+- Remain original and professionally written.
+
+Create separate Markdown files for every question.
+
+Create a script or other validation mechanism to check the word counts.
+
+## Q4. Architectural Critique — Cascading Drift in Multi-Agent Synthesis Pipelines
+
+Analyze this workflow:
+
+```text
+Developer Commit
+    ↓
+Agent A — Source Code Modification
+    ↓
+Agent B — Test Suite Generation
+    ↓
+Agent C — Evaluation and Approval
+    ↓
+Production Deployment
+```
+
+Explain how Agent B can encode flawed implementation behavior as expected behavior, leading Agent C to approve a false-positive release.
+
+Discuss:
+
+- Correlated agent failures.
+- Test oracle problems.
+- Circular validation.
+- Independent requirements.
+- Immutable specifications.
+- Deterministic validation gates.
+- Contract and invariant testing.
+- Independent mutation testing.
+
+## Q5. Garbage Collection Leaks and Microtask Loop Starvation
+
+Analyze the provided Node.js/V8 crash log.
+
+The assignment contains evidence of:
+
+- Socket buffer overflow.
+- Unhandled promise rejection.
+- 68,240 unresolved closures.
+- Heap usage at 98.4%.
+- Frequent garbage collection compaction.
+- JavaScript heap out-of-memory failure.
+
+Explain the likely causal progression, while distinguishing what the log proves from what requires profiling.
+
+Explain why low-concurrency UI tests may pass.
+
+Discuss heap snapshots, retained closures, backpressure, event-loop delay, load testing, and memory monitoring.
+
+## Q6. AI Code Safety Review and Prompt Engineering
+
+Analyze the insecure Python multi-tenant database query provided in the assignment.
+
+Explain:
+
+- SQL injection.
+- Tenant isolation failures.
+- Risks of direct string interpolation.
+- Parameterized queries.
+- Server-derived tenant identity.
+- Least privilege.
+- Connection management.
+
+Write a strict developer system prompt requiring secure database access, parameter binding, tenant authorization, safe resource handling, and structured output.
+
+Keep the answer defensive and avoid targeting real systems.
+
+## Q7. Flaky Tests and Clock-Drift Desynchronization
+
+Analyze the provided JavaScript automation pattern that uses a fixed 15-second sleep.
+
+Explain why it fails under:
+
+- Shared CPU scheduling.
+- Virtualized runners.
+- Network variability.
+- Event-loop contention.
+- Replication delays.
+
+Provide a short refactored implementation using explicit application-state events, bounded waits, or asynchronous state observers.
+
+Do not promise absolute determinism under arbitrary distributed-system conditions.
+
+## Q8. Systems Concurrency and Connection Pool Exhaustion
+
+Analyze the scenario involving 200 browser runners and:
+
+```text
+HikariPool-1 - Connection is not available,
+request timed out after 30000ms.
+```
+
+Explain how to distinguish:
+
+- Database locking.
+- Slow queries.
+- Connection leaks.
+- Pool exhaustion.
+- Application thread starvation.
+- Misconfigured thread-to-core ratios.
+
+Include exact diagnostic metrics such as active connections, idle connections, pending requests, acquisition latency percentiles, connection usage duration, database lock waits, thread states, CPU utilization, and thread dumps.
+
+## Q9. Headless CSS Layout Tree Failures
+
+Explain how 1,000 automated tests can pass while users receive a completely blank screen.
+
+Discuss:
+
+- DOM presence versus actual rendering.
+- CSS-in-JS compilation failures.
+- Visual regression testing.
+- Screenshot validation.
+- Layout and paint telemetry.
+- Nonblank pixel analysis.
+- Meaningful content visibility.
+- User-facing rendering assertions.
+
+## Q10. Autonomous Multi-Branch Agentic Loops
+
+Analyze an AI agent that creates 85 conflicting Git hotfix branches within 15 minutes and exhausts the cloud compute budget.
+
+Design safeguards including:
+
+- Sandboxed execution.
+- Scoped code-write privileges.
+- Branch creation quotas.
+- Resource budgets.
+- Retry limits.
+- Human approval gates.
+- Loop detection.
+- Emergency termination.
+- Audit logs.
+
+Define telemetry such as repeated patch hashes, repeated failures, branch creation rates, token consumption, compute spend, and unsuccessful iteration counts.
+
+## Q11. AST-Driven Test Selection
+
+Design an intelligent test-selection framework for a repository receiving more than 150 daily pull requests and containing 4,000 integration tests.
+
+Discuss:
+
+- AST differences.
+- Symbol-level change detection.
+- Dependency graphs.
+- Call graphs.
+- Runtime coverage mappings.
+- Transitive dependency analysis.
+- Impacted-test selection.
+- Critical regression suites.
+- Conservative fallback policies.
+
+Explain how to balance execution speed against missing important integration coverage.
+
+## Q12. Self-Healing Testing Engines
+
+Analyze the scenario where an automation engine incorrectly replaces a missing locator with an adjacent destructive button.
+
+Discuss:
+
+- Levenshtein distance.
+- Semantic roles.
+- Structural graph relationships.
+- Accessible states.
+- Action semantics.
+- Confidence thresholds.
+- Ambiguity detection.
+- Explicit authorization for destructive actions.
+
+Propose a weighted similarity model.
+
+Critical safety constraints must operate as hard vetoes rather than merely low similarity scores.
+
+## Q13. Model Context Protocol Sandboxing
+
+Rewrite the insecure shell-execution tool schema from the assignment into a zero-trust, read-only system-log retrieval tool.
+
+The tool must:
+
+- Read at most the trailing 150 lines.
+- Operate inside one explicitly authorized log directory.
+- Use an allowlisted log identifier.
+- Reject arbitrary command strings.
+- Reject command chaining.
+- Reject shell pipelines.
+- Reject subshell execution.
+- Reject path traversal.
+- Prevent symlink-based directory escapes.
+- Prevent arbitrary writes and file mutations.
+- Operate with read-only filesystem permissions.
+
+Provide a concise JSON schema and explain mandatory server-side enforcement.
+
+Do not assume JSON schema validation alone creates a security boundary.
+
+Use direct file-reading APIs instead of shell execution wherever possible.
+
+## Q14. Asynchronous Log Ingestion Architecture
+
+Design a scalable triage system capable of ingesting 35,000 verbose failure payloads within 30 seconds.
+
+Discuss:
+
+- API gateway.
+- Durable message brokers.
+- Object storage.
+- Bounded background workers.
+- Compression.
+- Deduplication.
+- Idempotency.
+- Backpressure.
+- Dead-letter queues.
+- Token rate limiting.
+- Database connection-pool limits.
+
+Explain how to avoid data loss within documented capacity and durability assumptions.
+
+## Q15. Distributed Tracing and Cascade Failures
+
+Use the exact OpenTelemetry span tree from the original assignment.
+
+The provided trace indicates:
+
+- API Gateway: ERROR, 2150 ms.
+- TokenService: OK, 12 ms.
+- LedgerEngine: ERROR, 2138 ms.
+- AccountService: OK, 95 ms.
+- LedgerDB update: Lock Wait Timeout Exceeded, 2043 ms.
+
+Identify the immediate failing component.
+
+Explain trace IDs, span IDs, parent-child relationships, and context propagation.
+
+Provide a concise database-team triage briefing covering:
+
+- Blocking transaction identification.
+- Transaction duration.
+- Lock acquisition order.
+- Indexed row access.
+- Isolation-level trade-offs.
+- Atomic updates.
+- Bounded retries.
+
+Do not assert that an isolation-level change alone will eliminate the problem without evidence.
+
+## Q16. Prompt Engineering and Context Contraction
+
+Analyze the ineffective multi-turn prompting conversation about extracting nested JSON from application logs.
+
+Explain:
+
+- Incrementally introduced constraints.
+- Missing complete specifications.
+- Missing input/output examples.
+- Context fragmentation.
+- Unverified generated patterns.
+
+Construct a comprehensive few-shot prompt defining the input format, ISO 8601 timestamps, multiline payloads, nested arrays, escaped strings, malformed input handling, and required outputs.
+
+Recognize that arbitrarily nested JSON cannot generally be parsed reliably using ordinary regular expressions. Recommend an appropriate JSON parser or a supported recursive regex engine when necessary.
+
+Include acceptance tests.
+
+## Q17. Quality Engineering for Healthcare Infrastructure
+
+Propose a testing-resource allocation across:
+
+- Unit testing.
+- Application security testing.
+- Consumer-driven contract testing.
+- API functional testing.
+- Visual regression testing.
+- Load and performance testing.
+
+Ensure the proposed allocation totals 100% and provide justification.
+
+Discuss synthetic test data, access control, auditability, protected-data handling, data integrity, and compliance-oriented engineering.
+
+Do not claim that testing alone guarantees HIPAA compliance.
+
+## Q18. OpenAPI Boundary and Security Testing
+
+Read the exact OpenAPI schema in the assignment.
+
+Include tests for:
+
+- Required idempotency-key header.
+- UUID validation.
+- Valid and invalid region enumerations.
+- Missing required request fields.
+- Unexpected properties.
+- Integer type validation.
+- Tenant ID boundaries.
+- Transaction amount boundaries.
+- Passcode format and length.
+- Nested metadata structures.
+- Maximum recursion depth.
+- Payload size limits.
+- Duplicate parameters.
+- Strict type validation.
+- Controlled malformed input handling.
+
+Use the precise numeric limits and schema constraints shown in the assignment PDF.
+
+Define expected validation responses, bounded processing time, absence of unauthorized state changes, and resistance to server crashes.
+
+Keep all mutation testing within authorized local environments.
+
+## Q19. Automated Quality Release Sign-Off Gates
+
+This question is compulsory even though the assignment states it carries no marks.
+
+Design an automated CI/CD release decision mechanism using:
+
+- Statement and branch coverage.
+- Historical integration-test results.
+- Security scans.
+- Active bug severities.
+- Contract tests.
+- Performance regression thresholds.
+- Hard release blockers.
+- Go/No-Go policies.
+- Canary deployments.
+- Automated rollback.
+
+Explain why aggregate quality scores must not override critical security or data-integrity failures.
+
+## Q20. Closed-Loop Observability and Adaptive Stress Testing
+
+Design a system that links production observability to pre-deployment testing.
+
+Discuss:
+
+- APM telemetry.
+- Distributed traces.
+- Error rates.
+- Latency percentiles.
+- Endpoint traffic.
+- Resource saturation.
+- Service dependency graphs.
+- Risk-based test prioritization.
+- Adaptive load profiles.
+- Controlled chaos testing.
+- Autoscaling test workers.
+
+Production telemetry should inform tests executed in authorized isolated environments.
+
+Do not perform uncontrolled fault injection against production systems.
+
+# 8. Q21 — PROFESSIONAL TECHNICAL ARTICLE
+
+Write an original engineering article between 750 and 1,500 words.
+
+Select Topic A:
+
+**Architectural Chaos: Engineering Asynchronous Network Interception and Fault-Injection Frameworks inside Playwright CI/CD Pipelines**
+
+Use the actual Q1 implementation as a practical case study.
+
+Do not write the results section until the practical implementation has been executed.
+
+Suggested article structure:
+
+1. Title.
+2. Abstract.
+3. Introduction.
+4. Why traditional automation fails under network variability.
+5. WebSocket interception architecture.
+6. Fibonacci-based fault injection.
+7. Canvas pixel-state synchronization.
+8. Race-condition detection.
+9. Circuit-breaker design.
+10. Integration with CI/CD pipelines.
+11. Actual local experimental observations.
+12. Architectural trade-offs.
+13. Limitations and future improvements.
+14. Conclusion.
+15. References.
+
+The article must:
+
+- Use proper Markdown headings.
+- Remain between 750 and 1,500 words.
+- Include genuine engineering analysis.
+- Include architectural trade-offs.
+- Reference actual project components.
+- Clearly identify observed experimental results.
+- Avoid plagiarism.
+- Cite relevant official technical documentation.
+- Avoid fabricated references, invented experiments, or unsupported statistics.
+
+Create a word-count verification mechanism.
+
+# 9. SECTION 0 — PRE-EVALUATION DISCLOSURES
+
+Create a document named:
+
+```text
+Submission/Section_0_Disclosures.md
+```
+
+Include the following mandatory questions:
+
+1. Consent to a 30-month bond including a 12-month internship.
+2. Confirmation of comfort with the employment bond.
+3. Confirmation of stipend and CTC details.
+4. Willingness to relocate to Gachibowli, Hyderabad.
+5. Motivation to pursue AI-Native Software Engineering.
+6. Motivation to join Frugal Testing.
+
+For personal decisions and employment information, use clearly marked placeholders requiring my input.
+
+Do not invent:
+
+- My consent.
+- Stipend amounts.
+- CTC amounts.
+- Employment terms.
+- Relocation commitments.
+
+Provide draft motivation answers that can be personalized using my genuine experiences.
+
+# 10. BEHAVIORAL AND FIT ASSESSMENT
+
+Create:
+
+```text
+Submission/Behavioral_Assessment.md
+```
+
+Include all four behavioral situations from the assignment:
+
+- Situation A: The Undocumented Legacy Crash.
+- Situation B: Autonomous AI Agent Alignment Conflicts.
+- Situation C: Technical Ambiguity vs Speed to Market.
+- Situation D: The Code-Coverage Metric Divergence.
+
+Explain what each option represents in a separate guidance section.
+
+Leave the actual selection blank for me to complete honestly.
+
+The final submission should contain only my selected option for each situation unless the assignment specifically requires further explanation.
+
+# 11. Q22 — PROFESSIONAL PORTFOLIO
+
+Create a professional portfolio template containing:
+
+- Full name.
+- LinkedIn URL.
+- Resume PDF download URL.
+- GitHub URL.
+- LeetCode URL, if applicable.
+- HackerRank URL, if applicable.
+- Relevant technical projects.
+- Live application links.
+- Technical repository links.
+
+Use placeholders for information that has not been provided.
+
+Do not invent my qualifications, experience, achievements, or URLs.
+
+Create a social media engagement checklist for the platforms listed in the original assignment:
+
+- Frugal Testing LinkedIn.
+- Rupesh Garg LinkedIn.
+- Bharti Garg LinkedIn.
+- BuildNexTech LinkedIn.
+- LinkedIn newsletter.
+- Frugal Testing Facebook.
+- Frugal Testing Instagram.
+- Frugal Testing YouTube.
+- Frugal Testing website.
+- BuildNexTech website.
+
+Create a folder where I can manually place genuine screenshots.
+
+Do not automate following, liking, commenting, or sharing on my behalf.
+
+# 12. Q23 — VIDEO CV
+
+Prepare a professional spoken script suitable for a recording lasting approximately 2 minutes and 30 seconds.
+
+Address the four mandatory prompts:
+
+1. How do you redefine the role of an AI-Native Software Engineer in an era where AI can generate functional code?
+2. Describe a complex technical challenge involving undocumented behavior, memory leaks, unstable networks, or another genuine engineering difficulty.
+3. How do you balance AI-assisted development with security, context management, and independent verification?
+4. How would you solve an ambiguous technical problem if generative AI were unavailable?
+
+Use understandable spoken English.
+
+Avoid overly formal or robotic wording.
+
+Use the completed assignment as a possible genuine example where appropriate.
+
+Do not invent past projects or personal accomplishments.
+
+Mark areas that require my own project details.
+
+Provide suggested speaking duration for each section.
+
+# 13. TECHNICAL WORKFLOW VIDEO PREPARATION
+
+The assignment requires a separate workflow video for each of Q1, Q2, and Q3.
+
+Create a demonstration script for each video.
+
+Each video must explicitly show all three mandatory checkpoints.
+
+## Checkpoint 1 — Output Window
+
+Show:
+
+- Running application.
+- Actual automation execution.
+- Real test results.
+- Relevant terminal logs.
+- Measured timings.
+- Failure detection and recovery where applicable.
+
+## Checkpoint 2 — Source Code
+
+Show:
+
+- Full source directory structure.
+- Server implementation.
+- Frontend implementation.
+- Automation implementation.
+- Test files.
+- Important engineering decisions.
+
+Create a file-by-file walkthrough order so that I can display all relevant source scripts without missing anything.
+
+## Checkpoint 3 — Generative AI Usage and Prompt History
+
+Show:
+
+- This original master prompt.
+- Actual Codex prompts.
+- Genuine debugging interactions.
+- Actual implementation changes.
+- Test failures.
+- How the AI-generated solution was verified and refined.
+
+Do not fabricate conversations or prompt history.
+
+Maintain an AI_Prompt_History.md engineering journal containing actual prompts available in the interaction, what they requested, associated changes, and validation outcomes.
+
+Where exact interaction history is not accessible, clearly mark it as requiring manual export or screenshot.
+
+Explain that the actual AI chat window must be shown during the recording.
+
+# 14. DOCUMENTATION AND LEARNING REQUIREMENTS
+
+Create extensive but understandable documentation.
+
+For every practical module explain:
+
+- What problem it solves.
+- Why the problem occurs.
+- How the implementation works.
+- Why the selected technology is appropriate.
+- Important functions and classes.
+- How data flows through the system.
+- What happens when an error occurs.
+- How the behavior is tested.
+- Alternative implementation approaches.
+- Current limitations.
+
+Create Mermaid architecture and sequence diagrams where useful.
+
+Create an Engineering_Decisions.md document describing major technical decisions and their trade-offs.
+
+Create a Learning_Guide.md that teaches the following from fundamentals:
+
+- HTML5 Canvas.
+- WebSockets.
+- HTTP versus WebSocket communication.
+- Playwright automation.
+- Network interception.
+- Asynchronous programming.
+- Fibonacci sequences.
+- Pixel-based image analysis.
+- Browser rendering.
+- Race conditions.
+- Circuit breakers.
+- REST APIs.
+- Cryptographic hashing.
+- HMAC-SHA512.
+- Nonces.
+- Replay protection.
+- Hash chains.
+- Shadow DOM.
+- Accessibility trees.
+- Automated testing.
+- CI/CD quality gates.
+- AI-assisted software development.
+
+Explain the concepts using examples from our own project.
+
+Create Interview_Preparation.md containing at least 30 relevant interview questions and clear answers based on the completed assignment.
+
+Include questions that challenge architectural decisions and implementation limitations.
+
+# 15. TESTING AND QUALITY ASSURANCE
+
+Testing is a first-class requirement.
+
+Do not finish development after merely generating source code.
+
+Execute:
+
+- Syntax validation.
+- Dependency verification.
+- Unit tests.
+- Integration tests.
+- End-to-end browser tests.
+- Negative tests.
+- Fault-injection tests.
+- Security validation tests.
+- Timing-related tests.
+- Recovery tests.
+
+Run the tests multiple times where timing variability is relevant.
+
+Record actual results.
+
+For failed tests:
+
+1. Capture the failure.
+2. Identify the likely root cause.
+3. Inspect the relevant code.
+4. Make a justified correction.
+5. Rerun the test.
+6. Record the observed outcome.
+
+Keep a genuine troubleshooting log.
+
+Separate deterministic correctness tests from scheduler-sensitive performance measurements.
+
+Do not silently change expected timing requirements to make results appear compliant.
+
+Create a Testing_Report.md containing:
+
+- Test identifier.
+- Requirement covered.
+- Description.
+- Expected behavior.
+- Actual observed behavior.
+- Pass/fail status.
+- Execution evidence location.
+- Known limitations.
+
+Produce an overall quality summary showing:
+
+- Total tests executed.
+- Passed tests.
+- Failed tests.
+- Skipped tests.
+- Reasons for skipped tests.
+- Unverified requirements.
+- Actual timing compliance statistics.
+
+# 16. OPTIONAL CI AND ENGINEERING IMPROVEMENTS
+
+After completing all mandatory requirements, add worthwhile improvements only if they do not jeopardize assignment completion.
+
+Possible improvements:
+
+- GitHub Actions workflow for local project tests.
+- Structured logging.
+- JUnit XML test reports.
+- Automated Markdown report generation.
+- Reproducible test seeds.
+- Health-check endpoints.
+- Windows PowerShell startup scripts.
+- Responsive application layout.
+- Automated screenshot collection.
+
+Do not prioritize optional features over the required assignment tasks.
+
+# 17. FINAL SUBMISSION DOCUMENT
+
+Create:
+
+```text
+Submission/Final_Submission.md
+```
+
+Consolidate the complete assignment into a single document suitable for export to PDF.
+
+The final document must follow this order:
+
+1. Candidate information.
+2. Section 0 — Pre-Evaluation Disclosures and Alignment.
+3. Section A — Practical Anti-AI Engineering and Automation.
+4. Q1 — Exact assignment question title and Google Drive folder link.
+5. Q2 — Exact assignment question title and Google Drive folder link.
+6. Q3 — Exact assignment question title and Google Drive folder link.
+7. Section B — Answers to Q4 through Q20.
+8. Behavioral and Fit Evaluation.
+9. Q21 — Complete technical article.
+10. Q22 — Professional portfolio and genuine social media evidence.
+11. Q23 — Video CV presentation link.
+
+Use the exact Section A titles:
+
+**Q1. Dynamic HTML5 Canvas State Drifts & Asynchronous Race Interceptions**
+
+Google Drive Folder Link: [Q1_DRIVE_LINK]
+
+**Q2. Cryptographic Replay Testing, Stateful Nonces & Hash-Chain API Chaining**
+
+Google Drive Folder Link: [Q2_DRIVE_LINK]
+
+**Q3. Sealed Closed-Boundary Shadow DOM Pathfinding & Accessibility Tree Refactoring**
+
+Google Drive Folder Link: [Q3_DRIVE_LINK]
+
+The Q1, Q2, and Q3 folders must each contain:
+
+- Complete raw source code or engineering artifacts.
+- Necessary setup and execution instructions.
+- One sequentially combined workflow video.
+
+Prepare a PDF-generation workflow if practical, but do not treat the document as submission-ready until I have provided all required personal information, genuine screenshots, video files, and Google Drive links.
+
+Use the required final PDF filename:
+
+```text
+<Name_of_Candidate>_<CollegeName>_<Roll_Number>.pdf
+```
+
+The final submission must be a single unified PDF.
+
+The assignment mentions a Word document for social media screenshots, but the overall mandatory submission format is PDF. Include those screenshots in the unified PDF and note this formatting interpretation.
+
+# 18. EXECUTION ROADMAP
+
+Perform the work in the following phases.
+
+## Phase 1 — Workspace inspection and planning
+
+- Inspect existing files.
+- Verify the assignment PDF.
+- Identify exact requirements.
+- Check Python and dependency versions.
+- Create the implementation plan.
+- Create the requirement traceability matrix.
+- Configure the virtual environment.
+- Install dependencies.
+- Verify Playwright and Chromium.
+
+## Phase 2 — Q1 application development
+
+- Build the local FastAPI server.
+- Implement WebSocket streaming.
+- Build the Canvas frontend.
+- Add controlled state transitions and coordinate drift.
+- Implement validation and structured error handling.
+- Verify that the application functions.
+
+## Phase 3 — Q1 automation
+
+- Implement real WebSocket interception.
+- Implement Fibonacci jitter.
+- Implement pixel detection.
+- Implement coordinate conversion.
+- Implement timed pointer action chains.
+- Implement circuit-breaker behavior.
+- Implement intercepted-message corruption.
+- Execute tests.
+- Measure actual results.
+- Collect evidence.
+
+## Phase 4 — Q2 implementation
+
+- Build the local transaction API.
+- Implement dynamic request chaining.
+- Implement HMAC authentication.
+- Implement nonce lifecycle management.
+- Implement atomic replay protection.
+- Implement transaction-event hash chaining.
+- Implement the timed replay test.
+- Execute positive and negative tests.
+- Collect evidence.
+
+## Phase 5 — Q3 implementation
+
+- Build nested Shadow DOM components.
+- Implement randomized class names.
+- Demonstrate standard closed-root limitations.
+- Implement controlled traversal instrumentation.
+- Develop the accessibility-based strategy.
+- Create the expert system prompt.
+- Execute tests and collect evidence.
+
+## Phase 6 — Analytical answers
+
+- Prepare all Q4–Q20 answers.
+- Verify the original source diagrams.
+- Validate technical correctness.
+- Check each answer's word count.
+- Refine the answers.
+
+## Phase 7 — Technical article
+
+- Review Q1 actual results.
+- Write the original article.
+- Verify references.
+- Check the article word count.
+
+## Phase 8 — Documentation and presentation
+
+- Complete the project READMEs.
+- Create architecture diagrams.
+- Create learning documentation.
+- Create interview preparation material.
+- Create the video demonstration scripts.
+- Prepare the Video CV script.
+
+## Phase 9 — Final verification
+
+- Run the complete applicable test suite.
+- Generate genuine reports.
+- Review every requirement in the traceability matrix.
+- Identify incomplete requirements.
+- Verify setup instructions.
+- Prepare the unified submission document.
+- Produce the final submission checklist.
+
+# 19. WORKING STYLE AND AUTONOMY
+
+Work independently through the phases wherever you have sufficient information and permission.
+
+Do not stop after each file creation to ask whether you should continue.
+
+Only request my input when genuinely required, such as:
+
+- Personal information.
+- Employment decisions.
+- Missing assignment material.
+- Installation or system permissions.
+- Genuine portfolio details.
+- External accounts.
+- Google Drive uploads.
+- Manual screenshots.
+- Video recording.
+
+Prioritize practical working implementations over lengthy theoretical discussion.
+
+When encountering an error, investigate it and attempt a justified correction before asking me for help.
+
+At the end of each phase, update a progress document containing:
+
+- Work completed.
+- Files created or modified.
+- Commands executed.
+- Tests executed.
+- Actual results.
+- Errors encountered.
+- Engineering decisions.
+- Remaining requirements.
+- Relevant concepts I need to understand.
+
+Do not erase evidence of genuine previous failures merely because they were later fixed.
+
+# 20. DEFINITION OF DONE
+
+The assignment is technically complete only when:
+
+- Q1 application runs locally.
+- Q1 WebSocket messages are genuinely intercepted.
+- Fibonacci latency injection is verified.
+- Pixel-based target discovery functions.
+- Target coordinates are derived from actual pixels.
+- Hover-drag-click interactions are executed.
+- Action-chain timing is measured and honestly assessed.
+- Coordinate drift and stale frames are handled.
+- Circuit-breaker behavior is demonstrated.
+- Corrupted WebSocket messages are validated.
+- Q2 local API functions.
+- Dynamic HMAC authentication functions.
+- Nonces and timestamps are validated.
+- Replay scheduling is measured.
+- Duplicate mutations are prevented.
+- The vulnerability alert is demonstrated through a real negative-control test.
+- Q3 nested Shadow DOM demonstration functions.
+- Closed-root limitations are accurately explained.
+- Accessibility-based strategy and system prompt are completed.
+- All analytical answers are completed and word-count checked.
+- The article contains 750–1,500 words.
+- Documentation and execution evidence exist.
+- Video walkthrough scripts exist.
+- The final submission draft is properly structured.
+- All remaining manual requirements are explicitly identified.
+
+Do not label the complete assignment as ready for submission if any mandatory criterion remains unverified or any required personal material is missing.
+
+# 21. FINAL HANDOVER
+
+When implementation is complete, provide a clear final handover containing:
+
+1. Overall completion status.
+2. Project architecture summary.
+3. Final directory structure.
+4. Exact PowerShell setup commands.
+5. Commands to start each application.
+6. Commands to run every automation suite.
+7. Commands to execute all tests.
+8. Actual test results.
+9. Actual timing results.
+10. Paths to generated evidence.
+11. Requirements that passed.
+12. Requirements that failed or remain unverified.
+13. Known technical limitations.
+14. Manual tasks I still need to complete.
+15. Instructions for recording each workflow video.
+16. Instructions for organizing Google Drive folders.
+17. Instructions for preparing the final PDF.
+18. Recommended topics to study before the interview.
+
+Explain the final implementation in beginner-friendly language without sacrificing technical accuracy.
+
+# BEGIN IMPLEMENTATION
+
+Start by inspecting the current workspace and the original assignment PDF if available.
+
+Create the implementation plan and traceability matrix.
+
+Verify the development environment and configure dependencies.
+
+Then begin building the Q1 Canvas streaming testbed.
+
+Continue through the execution roadmap, creating and verifying real working implementations rather than simply describing proposed solutions.
+
+Remember: the primary objective is to demonstrate genuine software engineering, automation testing, security reasoning, responsible AI usage, and measurable technical correctness.

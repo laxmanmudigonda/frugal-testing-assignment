@@ -65,4 +65,4 @@ function hit(e){
 canvas.onpointermove=e=>record(e.buttons?'drag':'hover',{x:e.clientX,y:e.clientY});
 canvas.onpointerdown=e=>{start=hit(e)?current.sequence:null;downX=e.clientX;record('down',{x:e.clientX,y:e.clientY})};
 canvas.onpointerup=e=>{if(e.clientX-downX===15 && hit(e)) armed=start;record('up',{x:e.clientX,y:e.clientY})};
-canvas.onclick=e=>{if(e.clientX===downX && hit(e)&&armed===current.sequence&&start===armed&&accepted!==start){accepted=start;record('accepted',{sequence:start})} record('click',{x:e.clientX,y:e.clientY})};
+canvas.onclick=e=>{if(e.clientX===downX && hit(e)&&armed===current.sequence&&start===armed&&accepted!==start){accepted=start;record('accepted',{sequence:start,symbol:current.symbol,scenario:location.hash.slice(1)})} record('click',{x:e.clientX,y:e.clientY})};

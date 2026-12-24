@@ -1,0 +1,95 @@
+{
+  "scenario": "dc838b2b95af408d8155687d11ac3e2b",
+  "target": {
+    "x": 411.9462536989544,
+    "y": 330.1373046875,
+    "lastGrey": null,
+    "activePixels": 685,
+    "sequence": 2,
+    "symbol": "ASTER",
+    "frames": 1,
+    "validated": 1592
+  },
+  "accepted": [
+    {
+      "event": "accepted",
+      "time": 1633.6000000014901,
+      "sequence": 2,
+      "symbol": "ASTER",
+      "scenario": "dc838b2b95af408d8155687d11ac3e2b"
+    }
+  ],
+  "raw_clicks": 2,
+  "ignored_clicks": 1,
+  "events": [
+    {
+      "event": "connected",
+      "time": 87.19999999552965
+    },
+    {
+      "event": "hover",
+      "time": 1604.2999999970198,
+      "x": 412,
+      "y": 330
+    },
+    {
+      "event": "down",
+      "time": 1607.3999999985099,
+      "x": 412,
+      "y": 330
+    },
+    {
+      "event": "drag",
+      "time": 1620.2999999970198,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "up",
+      "time": 1625.8999999985099,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "click",
+      "time": 1626.1999999955297,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "hover",
+      "time": 1631.8999999985099,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "down",
+      "time": 1632.6999999955297,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "up",
+      "time": 1633.1999999955297,
+      "x": 427,
+      "y": 330
+    },
+    {
+      "event": "accepted",
+      "time": 1633.6000000014901,
+      "sequence": 2,
+      "symbol": "ASTER",
+      "scenario": "dc838b2b95af408d8155687d11ac3e2b"
+    },
+    {
+      "event": "click",
+      "time": 1633.7999999970198,
+      "x": 427,
+      "y": 330
+    }
+  ],
+  "click_dispatches": [
+    1626.1999999955297,
+    1633.2999999970198
+  ]
+}
